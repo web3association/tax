@@ -41,5 +41,5 @@ The shift is gradual. Each step replaces part of a harmful tax with the same rev
 
 * The right size of the state. The same principles apply whether total revenue rises or falls.
 * Tax advice, or any one country’s tax rules in detail. Examples draw mainly on the UK.
-* The detailed design of land value taxes and holding charges on money, which the Land and Money resources partially cover in more detail.
+* The detailed design of land value taxes and holding charges on money, which the [Land](https://land.economy2.org) and [Money](https://money.economy2.org) resources partially cover in more detail.
 * Decisions about which public services should be provided, or at what level.
