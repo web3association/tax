@@ -7,9 +7,9 @@ description: >-
 
 # Public services and collateral in the currency
 
-A holding charge on money works only while people keep using the charged money. A simple rule can secure that: full access to public services requires holding a minimum deposit in the currency, placed where it is put to productive use. The deposit keeps demand for the currency steady, makes the charge hard to avoid, and links membership of the public system to contributing towards it.
+A government considering a minimum currency deposit for access to public services faces two decisions: which services the requirement covers and whether the charge collected on deposits justifies the cost to households. A refundable deposit remains the household’s asset. Only the holding charge paid into the budget counts as recurring tax revenue.
 
-The same kind of deposit can also act as security. Visitors can be required to hold one during their stay, and contracts made within the nation can require one, so that money is already in place if someone breaks the law or a contract.
+A visitor bond or a deposit securing a contract has a different purpose. Drawing on it to settle an established claim pays the party entitled to compensation. That payment should be accounted for separately from general tax receipts.
 
 
 
@@ -19,30 +19,21 @@ The same kind of deposit can also act as security. Visitors can be required to h
 2. If an uncharged alternative is easy to hold, such as a fixed-supply token marketed as digital gold, people convert their income into it as soon as they are paid and keep almost nothing in the charged currency.
 3. The tax base shrinks to the few minutes where money is used between payments, and the currency loses the steady demand it needs to keep its value.
 
-The Money resource describes the same problem for network coins in its page on [stable demand](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/stable-demand-incentives-and-network-effects).
+Money explains [how collateral is held, valued and released](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-tokens/collateral-liquidity-and-public-services-deposits), including the risk that a position cannot be withdrawn when needed.
 
 
 
 ## The proposal
 
-Every adult who uses public services holds a minimum deposit in the currency, in one of two productive forms:
+Under the proposal, an adult registering for the full range of services would hold a minimum amount in an approved lending or liquidity position. The government would specify the qualifying amount, the services covered and how residents demonstrate eligibility.
 
-* **Single-asset lending.** The deposit is lent to borrowers through a lending protocol, so it finances spending and investment instead of sitting idle.
-* **Exchange liquidity.** The deposit is paired with other tokens in an exchange pool, which makes trading cheaper for everyone using the market.
-
-Holding the deposit is the condition for full access to the services the state provides. It remains the holder's own money, earns a return, and can be withdrawn when they leave the system.
+A participant could withdraw the deposit on leaving the scheme, subject to any outstanding claim. The policy would need to say who bears a loss and how access continues if a qualifying provider delays withdrawal or fails.
 
 
 
-## Why it works
+## Revenue and household costs
 
-1. **Demand stays steady.** Every participant holds at least the minimum at all times, so demand for the currency cannot fall to zero.
-2. **The money is productive, not idle.** Lending and providing liquidity are exactly what the holding charge is meant to encourage. Following the Money resource's design, deposits in these positions pay a [reduced charge](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options).
-3. **The holder earns a return.** Interest from borrowers and fees from trading offset part of the reduced charge. A small net cost remains by design, so that large holders cannot keep increasing their share of the currency simply by holding it.
-4. **Everyone contributes to the shared base.** Each deposit pays its charge into the public budget, so access to services goes with a contribution towards them.
-5. **Switching no longer avoids the tax.** Converting other income into another asset does not remove anyone from the base, because the deposit stays in the currency.
-
-Governments already create demand for their currency by requiring taxes to be paid in it. A deposit requirement extends that from paying in the currency to holding it.
+For example, 10,000 participants each holding £500 at a reduced annual charge of 2 per cent would generate about £100,000 a year before relief and administration. The £5 million deposited would still belong to participants. If households would otherwise have held some of that money at a higher rate, count only the change in receipts when assessing the proposal.
 
 
 
@@ -67,14 +58,7 @@ A visitor who knows that misconduct will cost them money already held has a stro
 
 ## Collateral in contracts
 
-The same principle can apply to contracts made within the nation. A contract can require one or both parties to lock collateral in the currency for its duration. The collateral is released when the contract is fulfilled, and paid to the other party under the contract's terms if it is broken. Tenancies, building contracts, supply agreements, public procurement and loans could all be secured this way, and the law can make collateral a requirement for some of them.
-
-1. **It deters wrongdoing.** A party who will lose their collateral by breaking a contract has a strong reason to keep it.
-2. **It makes enforcement cheaper.** The injured party is paid from collateral that already exists, rather than pursuing a debt through the courts.
-3. **It keeps the money productive.** Held in a recognised lending or liquidity position, the collateral finances other activity while the contract runs.
-4. **It creates demand for the currency.** Every secured contract holds part of the currency for as long as the contract lasts.
-
-The Money resource already lists contract collateral among the productive uses that could pay a [reduced charge](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/why-apply-demurrage-to-the-network-coin) on a network coin, and its page on [collateral, liquidity and public-services deposits](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-tokens/collateral-liquidity-and-public-services-deposits) applies the same idea to a nation's currency.
+A private contract may also require security. The fiscal question is whether a pledged balance qualifies for a reduced rate and who receives any charge. Compensation paid to the other party should be recorded separately. Money covers [contract collateral and liquidity risks](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-tokens/collateral-liquidity-and-public-services-deposits).
 
 
 
@@ -91,16 +75,16 @@ This protects the qualifying money from being easily replaced. Every deposit and
 * **Nobody is excluded for lack of money.** The deposit can be built up from the citizen's dividend paid in their region, so every resident can meet it without saving from wages. See [keeping the system fair to low incomes](../designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes.md).
 * **Urgent care never depends on it.** Emergency treatment and the protection of vulnerable people remain available to everyone. The deposit governs registration for the full range of services, not treatment at the point of need.
 * **The minimum is modest and fixed in real terms**, so it stays affordable and does not tie up more of the currency than needed.
-* **Only recognised positions qualify.** Audited lending and liquidity protocols with limits on risk ensure that deposits are genuinely productive and safe.
+* **Limit qualifying positions and publish who bears losses.** Audits and exposure limits can reduce risk, but a household should know whether it must replenish the deposit after a provider fails.
 * **Hardship withdrawals are allowed**, with time to rebuild the deposit afterwards. This could be implemented as a low or no interest loan in times of need instead of actually withdrawing the collateral.
 * **Only a court or an agreed process can take a security deposit.** A deposit is drawn on only after a court decision, or the dispute process a contract sets out, never at an official's discretion.
 * **Visitor deposits are proportionate and published**, so they do not deter ordinary tourism and business, and they are returned promptly on departure.
 
 
 
-## How it differs from restricting network features
+## Access for households without savings
 
-The Money resource cautions against reserving a network's features for large holders, because that favours the wealthy and a rival network can offer the same features without the restriction. A public-services deposit differs on both counts. It is the same modest amount for every adult and can be funded from the dividend, and the services it unlocks, such as healthcare, schools and pensions, whether provided nationally or by regions, cannot be copied by a rival overnight.
+A uniform minimum can cost a low-income household more in practice because it ties up a larger share of its available cash. Before introducing it, set out how a resident with no savings registers, what happens while a dividend builds up the balance, and how a resident challenges a suspension. Include the cost of those protections in the budget.
 
 
 

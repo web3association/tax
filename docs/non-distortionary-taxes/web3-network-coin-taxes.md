@@ -10,20 +10,15 @@ A Web3 network is shared digital infrastructure: a ledger maintained by independ
 
 
 
-## How it works
+## Who pays and who receives the proceeds?
 
-1. Each network has a native coin, used to pay for network resources and to compensate the people who run its nodes.
-2. A small recurring charge on coin balances is paid into the network's treasury.
-3. Coins committed to productive positions, such as staking, exchange liquidity or single-asset lending, pay a reduced charge.
-4. The treasury pays node operators, developers and other contributors for their work, and the coins return to circulation.
-
-The tax is circular: holders pay in, contributors are paid out, and the coins flow back through the network. The Money resource sets out a [recommended implementation](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/recommended-demurrage-implementation).
+Coin holders fund the network treasury through a charge on balances. Transaction fees fall on users when they transact. Combining the two spreads costs between holders and active users. Receipts belong to the network treasury and should enter a national budget estimate only if an explicit arrangement transfers a share to government. Money sets out the [recommended collection and rate rules](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/recommended-demurrage-implementation).
 
 
 
-## Why it discourages nothing useful
+## What determines the burden?
 
-The reasoning is the same as for [holding charges on money](holding-charges-on-money.md). The number of coins does not shrink when they are taxed, because every coin is always held by someone. The charge discourages only idle holding, and with it the passive concentration of the coin and of the influence over consensus and governance that comes with it.
+At the same charge rate, two users holding the same balance for the same time contribute the same number of coins, even if one makes many more transactions. A reduced rate for qualifying uses shifts some of the funding burden towards holders who need liquid balances. Compare both the holding charge and any transaction fees when assessing who pays.
 
 The condition is also the same: people must keep using the network. A rival can copy open-source code, so the sustainable rate is limited by the value the network delivers. Deep liquidity, useful applications and reduced charges for productive positions keep demand steady, as the Money resource explains in [stable demand, incentives and network effects](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/stable-demand-incentives-and-network-effects).
 
