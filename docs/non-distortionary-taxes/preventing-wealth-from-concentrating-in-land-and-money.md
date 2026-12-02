@@ -12,9 +12,9 @@ Land and money taxes are not only less harmful than taxes on work and enterprise
 
 ## Why land and money accumulate
 
-**Land does not wear out.** Its value rises with the growth of the community around it, not with the owner's effort. In the UK, land makes up [more than 60 per cent](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/1995to2021) of national net worth, and rising land prices account for most of the growth in house prices since the 1950s, as the Land resource sets out in [rising land prices, inheritance and inequality](https://app.gitbook.com/s/Ar0pOTMkNQuZqg8Mzkxb/problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality).
+**Land does not wear out.** Its value rises with the growth of the community around it, not with the owner's effort. In the UK, land makes up [more than 60 per cent](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/1995to2021) of national net worth, and rising land prices account for most of the growth in house prices since the 1950s, as the Land resource sets out in [rising land prices, inheritance and inequality](https://land.economy2.org/problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality).
 
-**Money is cheap to store.** Unlike goods, which spoil, and labour, which cannot be saved, money can be held for years at little cost and lent at interest. The Money resource explains the [consequences of low-cost storable money](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/money/consequences-of-low-cost-storable-money).
+**Money is cheap to store.** Unlike goods, which spoil, and labour, which cannot be saved, money can be held for years at little cost and lent at interest. The Money resource explains the [consequences of low-cost storable money](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/money/consequences-of-low-cost-storable-money).
 
 
 

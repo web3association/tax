@@ -53,4 +53,4 @@ The town raises tobacco duty until it brings in another £1,000.
 | Is that change wanted? | No                        | Yes                | Yes                       |
 | Is the revenue stable? | Yes                       | Yes                | It falls as smoking falls |
 
-Real taxes are more complicated. Taxes on wages are spread across millions of decisions, land has to be valued, and tobacco duty raises questions of fairness and addiction. The rest of the resource takes each of these up, starting with [why we tax](why-we-tax.md) and [how to compare taxes](how-to-compare-taxes.md).
+Real taxes are more complicated. Taxes on wages are spread across millions of decisions, land has to be valued, and tobacco duty raises questions of fairness and addiction. The rest of the resource takes each of these up, starting with [why we tax](../the-main-types-of-tax/why-we-tax.md) and [how to compare taxes](../the-main-types-of-tax/how-to-compare-taxes.md).

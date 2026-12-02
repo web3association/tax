@@ -6,7 +6,7 @@ description: >-
 
 # Holding charges on money
 
-A holding charge on money, known as demurrage, is a small recurring charge on money balances. Like a land value tax, it falls on a base that cannot shrink, and the only thing it discourages is storing more money idle than is needed. The [Money resource](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/money/demurrage) develops the idea in depth; this page summarises it as a tax on a national currency. The same charge on a Web3 network's own coin is covered in [Web3 network coin taxes](web3-network-coin-taxes.md).
+A holding charge on money, known as demurrage, is a small recurring charge on money balances. Like a land value tax, it falls on a base that cannot shrink, and the only thing it discourages is storing more money idle than is needed. The [Money resource](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/money/demurrage) develops the idea in depth; this page summarises it as a tax on a national currency. The same charge on a Web3 network's own coin is covered in [Web3 network coin taxes](web3-network-coin-taxes.md).
 
 
 
@@ -32,7 +32,7 @@ Taxing money therefore does not reduce the amount of it, just as taxing land doe
 
 It discourages excessive idle storage of money, and encourages spending, lending and investing. This is not mainly about people deliberately hoarding. Large balances often build up simply because leaving money unused costs nothing, so more of it sits idle than anyone needs for day-to-day payments or a sensible reserve.
 
-Gesell argued that money's low cost of storage gives its holders an advantage over people selling goods and labour, which cannot wait without loss. The Money resource sets out [the consequences of that advantage](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/money/consequences-of-low-cost-storable-money). Idle money blocks exchange for others in the same way an empty site blocks use, and large balances that grow without cost add to the [concentration of wealth](preventing-wealth-from-concentrating-in-land-and-money.md).
+Gesell argued that money's low cost of storage gives its holders an advantage over people selling goods and labour, which cannot wait without loss. The Money resource sets out [the consequences of that advantage](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/money/consequences-of-low-cost-storable-money). Idle money blocks exchange for others in the same way an empty site blocks use, and large balances that grow without cost add to the [concentration of wealth](preventing-wealth-from-concentrating-in-land-and-money.md).
 
 Because the charge is proportional, working balances that are spent within weeks pay very little. The cost falls mainly on large balances left idle for long periods.
 
@@ -46,7 +46,7 @@ A currency belongs to the nation that issues it and is held by the nation's memb
 
 ## The condition: people keep using it
 
-The charge is non-distortionary only while people keep using the charged money. The number of units is fixed by the issuer, but people can still hold smaller balances in real terms, or convert their income into an uncharged alternative as soon as they are paid. In digital networks switching can be almost instant. The Money resource's pages on [stable demand](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-network-coins/stable-demand-incentives-and-network-effects) and [risks](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-network-coins/risks-and-challenges) conclude that the sustainable rate is limited by how useful the money is compared with its alternatives.
+The charge is non-distortionary only while people keep using the charged money. The number of units is fixed by the issuer, but people can still hold smaller balances in real terms, or convert their income into an uncharged alternative as soon as they are paid. In digital networks switching can be almost instant. The Money resource's pages on [stable demand](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/stable-demand-incentives-and-network-effects) and [risks](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/risks-and-challenges) conclude that the sustainable rate is limited by how useful the money is compared with its alternatives.
 
 **Linking public services to a deposit secures the condition.** If full access to national public services requires a minimum deposit in the currency, held in lending or exchange liquidity, everyone keeps a productive balance and switching no longer avoids the charge. [Public services and collateral in the currency](public-services-and-collateral-in-the-currency.md) sets out the proposal.
 

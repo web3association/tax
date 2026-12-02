@@ -18,7 +18,7 @@ Public services are paid for together but used unequally. Some of that inequalit
 4. A corrective tax collects more from the products linked to higher costs, in proportion to how much of them people consume.
 5. The pooled system then asks more of those whose choices draw on it more, which is fairer to everyone who pays into it.
 
-This applies the [benefit-received and costs-imposed ideas of fairness](../introduction-and-scope/why-we-tax.md).
+This applies the [benefit-received and costs-imposed ideas of fairness](../the-main-types-of-tax/why-we-tax.md).
 
 
 

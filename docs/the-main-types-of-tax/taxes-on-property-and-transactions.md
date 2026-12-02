@@ -19,7 +19,7 @@ An annual charge on the value of land and the buildings on it. Examples include 
 **What they do well**
 
 * **The base cannot move.** A house or an office cannot be shifted abroad, so the tax is hard to avoid and its revenue is stable.
-* **They fund services that raise the value of the property taxed.** Good schools, transport and safety are reflected in property prices, which fits the [benefit-received idea of fairness](../introduction-and-scope/why-we-tax.md).
+* **They fund services that raise the value of the property taxed.** Good schools, transport and safety are reflected in property prices, which fits the [benefit-received idea of fairness](why-we-tax.md).
 * **They do little harm to growth.** OECD research ranks recurrent taxes on immovable property as the [least harmful](../problems-with-distortionary-taxes/which-distortions-matter-most.md) of the major taxes.
 
 

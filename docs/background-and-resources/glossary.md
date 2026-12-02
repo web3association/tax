@@ -4,7 +4,7 @@ description: Definitions of the terms used across the resource.
 
 # Glossary
 
-**Ability to pay.** The idea that people with more income or wealth should contribute more. See [why we tax](../introduction-and-scope/why-we-tax.md).
+**Ability to pay.** The idea that people with more income or wealth should contribute more. See [why we tax](../the-main-types-of-tax/why-we-tax.md).
 
 **Average rate.** Total tax divided by the total base, such as total income.
 

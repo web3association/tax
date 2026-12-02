@@ -20,7 +20,7 @@ In the UK, employees and employers pay National Insurance contributions. Employe
 
 ## What they do well
 
-* **They link paying in to receiving.** People can see what their contributions buy, which builds support for the system and fits the [benefit-received idea of fairness](../introduction-and-scope/why-we-tax.md).
+* **They link paying in to receiving.** People can see what their contributions buy, which builds support for the system and fits the [benefit-received idea of fairness](why-we-tax.md).
 * **They pool risk across a working life.** Contributions in good years fund support in illness, unemployment and old age.
 * **They are cheap to collect.** Employers deduct and pay them alongside income tax.
 

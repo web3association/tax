@@ -2,7 +2,7 @@
 description: The main sources behind the resource, grouped by topic.
 ---
 
-# Resources and further reading
+# Sources and further reading
 
 The sources below support the main claims in this resource. Start with the first item in each group.
 
@@ -33,7 +33,7 @@ The sources below support the main claims in this resource. Start with the first
 
 ## Land and natural resources
 
-* The [Land resource](https://app.gitbook.com/s/Ar0pOTMkNQuZqg8Mzkxb/) and its reading list.
+* The [Land resource](https://land.economy2.org) and its reading list.
 * Henry George, _Progress and Poverty_ (1879).
 * Norwegian Petroleum, [_The petroleum tax system_](https://www.norskpetroleum.no/en/economy/petroleum-tax/).
 
@@ -41,8 +41,8 @@ The sources below support the main claims in this resource. Start with the first
 
 ## Money and Web3 networks
 
-* The [Money resource](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/money/demurrage), especially [why apply demurrage to the network coin](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-network-coins/why-apply-demurrage-to-the-network-coin) and the [division of responsibilities](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-networks/division-of-responsibilities).
-* The [Treasuries resource](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/web3-treasuries/funding-responsibilities) on funding responsibilities.
+* The [Money resource](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/money/demurrage), especially [why apply demurrage to the network coin](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/why-apply-demurrage-to-the-network-coin) and the [division of responsibilities](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-networks/division-of-responsibilities).
+* The [Treasuries resource](https://docs.treasuries.io/web3-treasuries/funding-responsibilities) on funding responsibilities.
 * Silvio Gesell, _The Natural Economic Order_ (1916).
 * John Maynard Keynes, [_The General Theory of Employment, Interest and Money_, chapter 23](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) (1936).
 * Milton Friedman, _The Optimum Quantity of Money_ (1969).
@@ -51,7 +51,7 @@ The sources below support the main claims in this resource. Start with the first
 
 ## Self-government and plurality
 
-* The Nationalism resource on [devolution, federalism and regional autonomy](https://app.gitbook.com/s/uHeb1KcnRkKjMhxArBFT/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy) and [pluralism between and within political communities](https://app.gitbook.com/s/uHeb1KcnRkKjMhxArBFT/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities).
+* The Nationalism resource on [devolution, federalism and regional autonomy](https://docs.nationalism.io/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy) and [pluralism between and within political communities](https://docs.nationalism.io/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities).
 
 
 

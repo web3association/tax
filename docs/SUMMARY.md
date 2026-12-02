@@ -3,16 +3,17 @@
 * [Overview](README.md)
 * [Foreword and disclaimers](foreword-and-disclaimers.md)
 
-## Introduction and scope
+## Introduction <a href="#introduction-and-scope" id="introduction-and-scope"></a>
 
-* [Taxation: the argument and scope](introduction-and-scope/argument-and-scope.md)
+* [Taxation at a glance](introduction-and-scope/argument-and-scope.md)
 * [The five core taxes and who is responsible for them](introduction-and-scope/the-five-core-taxes.md)
 * [A simple worked example](introduction-and-scope/a-simple-worked-example.md)
-* [Why we tax](introduction-and-scope/why-we-tax.md)
-* [How to compare taxes](introduction-and-scope/how-to-compare-taxes.md)
+* [Common questions](introduction-and-scope/common-questions.md)
 
 ## The main types of tax
 
+* [Why we tax](the-main-types-of-tax/why-we-tax.md)
+* [How to compare taxes](the-main-types-of-tax/how-to-compare-taxes.md)
 * [Taxes on personal income](the-main-types-of-tax/taxes-on-personal-income.md)
 * [Payroll taxes and social insurance contributions](the-main-types-of-tax/payroll-taxes-and-social-insurance-contributions.md)
 * [Taxes on company profits](the-main-types-of-tax/taxes-on-company-profits.md)
@@ -58,15 +59,17 @@
 * [A gradual transition and keeping it accountable](designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable.md)
 * [A worked tax shift](designing-a-better-tax-mix/a-worked-tax-shift.md)
 
-## Objections, evidence and open questions
+## Evidence and open questions <a href="#objections-evidence-and-open-questions" id="objections-evidence-and-open-questions"></a>
 
-* [Common questions](objections-evidence-and-open-questions/common-questions.md)
 * [What the research establishes and what remains uncertain](objections-evidence-and-open-questions/what-the-research-establishes.md)
 * [Tax shifts in practice](objections-evidence-and-open-questions/tax-shifts-in-practice.md)
 
-## Background and resources
+## Background
 
-* [A short history of tax thinking](background-and-resources/a-short-history-of-tax-thinking.md)
+* [A short history of tax thinking](background/a-short-history-of-tax-thinking.md)
+
+## Resources <a href="#background-and-resources" id="background-and-resources"></a>
+
 * [Connections to related resources](background-and-resources/connections-to-land-money-and-organisational-reform.md)
 * [Glossary](background-and-resources/glossary.md)
-* [Resources and further reading](background-and-resources/resources-and-further-reading.md)
+* [Sources and further reading](background-and-resources/resources-and-further-reading.md)

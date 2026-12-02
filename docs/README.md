@@ -26,14 +26,15 @@ The shift is gradual. Each step replaces part of a harmful tax with the same rev
 
 ## What is covered
 
-* **Introduction and scope:** The core argument, the five core taxes and which level of government is responsible for each, a simple worked example, why we tax and how taxes can be compared.
-* **The main types of tax:** How each major tax works, from income tax and payroll contributions to VAT, property and inheritance taxes, the problems each creates and its long-term direction.
+* **Introduction:** The argument at a glance, the five core taxes and which level of government is responsible for each, a simple worked example and answers to common questions.
+* **The main types of tax:** Why we tax and how taxes can be compared, then how each major tax works, from income tax and payroll contributions to VAT, property and inheritance taxes, the problems each creates and its long-term direction.
 * **Problems with distortionary taxes:** How taxes discourage useful activity, which do the most damage per pound raised, and how avoidance and mobile tax bases shift the burden onto people who can’t move.
 * **Non-distortionary taxes:** Why charges on land, money and Web3 network coins discourage only idle holding, how each would work, how they stop wealth concentrating and how much they could raise.
 * **Corrective and natural resource taxes:** Taxes designed to reduce harmful use, with evidence from tobacco and sugar, charges on natural resources, and linking the revenue to the services that deal with the harm.
 * **Designing a better tax mix:** The order in which harmful taxes are phased out, keeping the system fair to low incomes, and a gradual, accountable transition with a worked example.
-* **Objections, evidence and open questions:** Answers to common questions, what the research establishes and what remains uncertain, and lessons from real tax shifts such as those in Estonia, British Columbia and Pennsylvania.
-* **Background and resources:** A short history of tax thinking, connections to the related resources, a glossary and further reading.
+* **Evidence and open questions:** What the research establishes and what remains uncertain, and lessons from real tax shifts such as those in Estonia, British Columbia and Pennsylvania.
+* **Background:** A short history of tax thinking, from Adam Smith to the recent proposals in this resource.
+* **Resources:** Connections to the related resources, a glossary, and sources and further reading.
 
 
 

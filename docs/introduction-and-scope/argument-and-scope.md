@@ -4,7 +4,7 @@ description: >-
   taxes on land, natural resources, money, network coins and harm.
 ---
 
-# Taxation: the argument and scope
+# Taxation at a glance
 
 Governments in OECD countries collected an average of [34 per cent of national income](https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en/full-report.html) in tax in 2024. Most of it came from wages, profits and spending. This resource asks one question of every tax: what does it discourage, and is that something we want less of? The answer leads to a long-term goal: gradually replace taxes on work, saving and enterprise with five core taxes on land, money, network coins, natural resources and harm.
 
@@ -21,30 +21,4 @@ Governments in OECD countries collected an average of [34 per cent of national i
 7. The transition is gradual. Each step is revenue-neutral and announced in advance, so households, businesses and markets can adjust without sudden jumps.
 8. The system stays fair throughout. Land and money charges fall mostly on holders of large assets, dividends reach everyone, although their size can differ between regions, and the burden of corrective taxes on low incomes is offset.
 
-
-
-## What this resource covers
-
-* How the main taxes work and the problems each creates.
-* Why distortion matters, and which taxes cause the most and the least.
-* The five core taxes, and which level of government should be responsible for each.
-* Land, money and network coins as bases that cannot shrink, and why charging land and money prevents wealth concentrating.
-* How linking public services to a deposit in the currency keeps a money charge hard to avoid.
-* How a network coin tax can fund open protocols in place of centralised platforms, and why corporation tax on those platforms should stay until they are replaced.
-* Natural resource and corrective taxes as desirable distortions, and why resources also need policy and planning.
-* The case that corrective taxes fund public services more fairly.
-* How a gradual tax shift could be designed, phased in and kept accountable.
-
-
-
-## What it does not cover
-
-It does not argue for a particular size of state. The same principles apply whether total revenue rises or falls.
-
-It is not tax advice and does not describe any one country's rules in detail. The categories follow the [OECD's classification of taxes](https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en/full-report/the-oecd-classification-of-taxes-and-interpretative-guide_c852c459.html) so that the analysis applies across countries. Examples draw on the UK where its evidence is strongest.
-
-
-
-## Relationship to other resources
-
-The [Land resource](https://app.gitbook.com/s/Ar0pOTMkNQuZqg8Mzkxb/) develops land value taxation in depth, and the [Money resource](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/money/demurrage) develops holding charges on money and Web3 network coins. This resource summarises both and places them alongside the rest of the tax system.
+The categories of tax follow the [OECD's classification of taxes](https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en/full-report/the-oecd-classification-of-taxes-and-interpretative-guide_c852c459.html) so that the analysis applies across countries, and examples draw on the UK where its evidence is strongest.

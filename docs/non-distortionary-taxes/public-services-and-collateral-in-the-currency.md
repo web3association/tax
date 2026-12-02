@@ -19,7 +19,7 @@ The same kind of deposit can also act as security. Visitors can be required to h
 2. If an uncharged alternative is easy to hold, such as a fixed-supply token marketed as digital gold, people convert their income into it as soon as they are paid and keep almost nothing in the charged currency.
 3. The tax base shrinks to the few minutes where money is used between payments, and the currency loses the steady demand it needs to keep its value.
 
-The Money resource describes the same problem for network coins in its page on [stable demand](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-network-coins/stable-demand-incentives-and-network-effects).
+The Money resource describes the same problem for network coins in its page on [stable demand](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/stable-demand-incentives-and-network-effects).
 
 
 
@@ -37,8 +37,8 @@ Holding the deposit is the condition for full access to the services the state p
 ## Why it works
 
 1. **Demand stays steady.** Every participant holds at least the minimum at all times, so demand for the currency cannot fall to zero.
-2. **The money is productive, not idle.** Lending and providing liquidity are exactly what the holding charge is meant to encourage. Following the Money resource's design, deposits in these positions pay a [reduced charge](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options).
-3. **The holder earns a return.** Interest from borrowers and fees from trading offset part or all of the reduced charge.
+2. **The money is productive, not idle.** Lending and providing liquidity are exactly what the holding charge is meant to encourage. Following the Money resource's design, deposits in these positions pay a [reduced charge](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options).
+3. **The holder earns a return.** Interest from borrowers and fees from trading offset part of the reduced charge. A small net cost remains by design, so that large holders cannot keep increasing their share of the currency simply by holding it.
 4. **Everyone contributes to the shared base.** Each deposit pays its charge into the public budget, so access to services goes with a contribution towards them.
 5. **Switching no longer avoids the tax.** Converting other income into another asset does not remove anyone from the base, because the deposit stays in the currency.
 
@@ -74,7 +74,7 @@ The same principle can apply to contracts made within the nation. A contract can
 3. **It keeps the money productive.** Held in a recognised lending or liquidity position, the collateral finances other activity while the contract runs.
 4. **It creates demand for the currency.** Every secured contract holds part of the currency for as long as the contract lasts.
 
-The Money resource already lists contract collateral among the productive uses that could pay a [reduced charge](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-network-coins/why-apply-demurrage-to-the-network-coin) on a network coin.
+The Money resource already lists contract collateral among the productive uses that could pay a [reduced charge](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/why-apply-demurrage-to-the-network-coin) on a network coin, and its page on [collateral, liquidity and public-services deposits](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-tokens/collateral-liquidity-and-public-services-deposits) applies the same idea to a nation's currency.
 
 
 

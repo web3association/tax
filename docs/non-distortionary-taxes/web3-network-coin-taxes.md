@@ -6,7 +6,7 @@ description: >-
 
 # Web3 network coin taxes
 
-A Web3 network is shared digital infrastructure: a ledger maintained by independent operators, on which people can hold assets, trade, communicate and run applications. A holding charge on the network's own coin can fund that infrastructure and the open services built on it, much as a land value tax funds a town. The Money resource develops the design in [why apply demurrage to the network coin](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-network-coins/why-apply-demurrage-to-the-network-coin).
+A Web3 network is shared digital infrastructure: a ledger maintained by independent operators, on which people can hold assets, trade, communicate and run applications. A holding charge on the network's own coin can fund that infrastructure and the open services built on it, much as a land value tax funds a town. The Money resource develops the design in [why apply demurrage to the network coin](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/why-apply-demurrage-to-the-network-coin).
 
 
 
@@ -17,7 +17,7 @@ A Web3 network is shared digital infrastructure: a ledger maintained by independ
 3. Coins committed to productive positions, such as staking, exchange liquidity or single-asset lending, pay a reduced charge.
 4. The treasury pays node operators, developers and other contributors for their work, and the coins return to circulation.
 
-The tax is circular: holders pay in, contributors are paid out, and the coins flow back through the network. The Money resource sets out a [recommended implementation](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-network-coins/recommended-demurrage-implementation).
+The tax is circular: holders pay in, contributors are paid out, and the coins flow back through the network. The Money resource sets out a [recommended implementation](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/recommended-demurrage-implementation).
 
 
 
@@ -25,7 +25,7 @@ The tax is circular: holders pay in, contributors are paid out, and the coins fl
 
 The reasoning is the same as for [holding charges on money](holding-charges-on-money.md). The number of coins does not shrink when they are taxed, because every coin is always held by someone. The charge discourages only idle holding, and with it the passive concentration of the coin and of the influence over consensus and governance that comes with it.
 
-The condition is also the same: people must keep using the network. A rival can copy open-source code, so the sustainable rate is limited by the value the network delivers. Deep liquidity, useful applications and reduced charges for productive positions keep demand steady, as the Money resource explains in [stable demand, incentives and network effects](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-network-coins/stable-demand-incentives-and-network-effects).
+The condition is also the same: people must keep using the network. A rival can copy open-source code, so the sustainable rate is limited by the value the network delivers. Deep liquidity, useful applications and reduced charges for productive positions keep demand steady, as the Money resource explains in [stable demand, incentives and network effects](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/stable-demand-incentives-and-network-effects).
 
 
 
@@ -63,6 +63,6 @@ The network crosses borders. Anyone with an internet connection can use it, pays
 
 ## Risks to manage
 
-* **Treasury capture.** A large recurring treasury attracts attempts to capture its spending. Funding should be released against milestones and paid directly to contributors, as the Treasuries resource discusses in [funding responsibilities](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/web3-treasuries/funding-responsibilities).
+* **Treasury capture.** A large recurring treasury attracts attempts to capture its spending. Funding should be released against milestones and paid directly to contributors, as the Treasuries resource discusses in [funding responsibilities](https://docs.treasuries.io/web3-treasuries/funding-responsibilities).
 * **Competition from copies.** The charge must stay below the value the network delivers.
 * **Untested at scale.** No large network has yet run this model for long, so it should start at a low rate and rise only with evidence.
