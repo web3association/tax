@@ -80,7 +80,7 @@ Only where the regions agree to share:
 
 [**Web3 network coin tax**](../non-distortionary-taxes/web3-network-coin-taxes.md)**: shared digital infrastructure and global public goods**
 
-A network serves users everywhere, so its tax funds infrastructure that no single nation or company should own. The network's treasury allocates the revenue, as the Treasuries resource's page on [funding responsibilities](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/web3-treasuries/funding-responsibilities) describes.
+A network serves users everywhere, so its tax funds infrastructure that no single nation or company should own. The network's treasury allocates the revenue, as the Treasuries resource's page on [funding responsibilities](https://docs.web3treasuries.org) describes.
 
 * Running nodes and securing the network
 * Developing and maintaining protocols, including security audits

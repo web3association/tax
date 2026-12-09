@@ -1,62 +1,29 @@
----
-description: >-
-  How this resource relates to the Land, Money, Nationalism, Treasuries and
-  Contributionism resources.
----
-
 # Connections to related resources
 
-This resource sits alongside several others that examine related institutions. They share a concern with unearned income, self-government and the rewards of contribution, but each makes its own case and needs its own evidence.
+Tax reform sits alongside several sister resources examining related economic, political and governance institutions. They share a concern with unearned income, self-government and rewarding contribution, and reading them alongside the proposals here fills in the deeper design and evidence behind each part of the system.
 
 
 
-## Land
+## Economy2
 
-The [Land resource](https://land.economy2.org) develops land value taxation in depth: why locations have value, who pays, how land is valued, how a transition can protect existing owners, and what the evidence shows.
-
-This resource places that tax in the wider system, as the main source of revenue for local and regional communities.
-
-
-
-## Money and Web3 networks
-
-The [Money resource](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/money/demurrage) develops demurrage: the problems of money that is cheap to hold, how a holding charge works and how it applies to a Web3 network coin.
-
-This resource treats demurrage as two of its five core taxes: a [money tax](../non-distortionary-taxes/holding-charges-on-money.md) at the national level and a [network coin tax](../non-distortionary-taxes/web3-network-coin-taxes.md) at the global level. The Money resource's [division of responsibilities](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-networks/division-of-responsibilities) explains how a network's own coin and nations' token money can coexist on the same network. The [public-services deposit](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md) applies the Money resource's [financial liquidity incentives](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options) to a nation.
-
-Land and money reforms support each other. A holding charge on money can push savings towards buying land; a land value tax removes much of the advantage of doing so. Gesell proposed both together for this reason.
+* [**Land**](https://land.economy2.org)**:** Develops land value taxation in depth—why locations have value, who bears the tax, how land is valued, how a transition can protect existing owners and what the evidence shows. Read it for the full case behind the core tax proposed here for local and regional communities.
+* [**Money**](https://money.economy2.org)**:** Develops demurrage in detail, covering why cheap-to-store money creates unearned advantage, how a holding charge works on national currency and a Web3 network coin, how [division of responsibilities](https://money.economy2.org/web3-networks/division-of-responsibilities) lets network coins and national token currencies coexist, and how [financial liquidity incentives](https://money.economy2.org/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options) inform the [public-services deposit](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md). Read it alongside Land: a holding charge on money can push savings towards land, while a land value tax removes the gain from holding land idly, so the two reforms reinforce each other.
+* [**Contributionism**](https://docs.contributionism.io)**:** Examines how organisations are owned and governed, proposing [temporary compensation rights](https://docs.contributionism.io/the-contributionist-framework/compensation-rights-and-temporary-surplus-sharing) and [temporary governance rights](https://docs.contributionism.io/the-contributionist-framework/governance-rights-and-justified-differences) so rewards follow ongoing contribution rather than perpetual ownership. Read it for the organisational counterpart to taxing unearned returns from land and money (discussed in its page on [land, money and wider economic reform](https://docs.contributionism.io/future-implications-and-broader-interpretations/relationship-to-land-money-and-wider-economic-reform)), and for the principles of [transparent priorities and accountable leadership](https://docs.contributionism.io/the-contributionist-framework/equal-treatment-transparent-priorities-and-accountable-leadership) that inform [the transition](../designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable.md).
 
 
 
-## Nationalism
+## Politics2
 
-The [Nationalism resource](https://docs.nationalism.io) examines self-determination, regional autonomy and pluralism. Its page on [devolution, federalism and regional autonomy](https://docs.nationalism.io/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy) identifies fiscal capacity as a main practical limit on regional self-government, and its page on [pluralism between and within political communities](https://docs.nationalism.io/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities) considers how different communities can make different choices.
-
-Local and regional land value taxes give communities a revenue of their own, generated by the value they create, so they can make those choices without depending on transfers from elsewhere. National money taxes fund the responsibilities a nation shares, which can be kept to national government, defence and international relations. No community has to fund institutions in another region that it disagrees with: any sharing between regions is agreed rather than required. See [the five core taxes](../introduction-and-scope/the-five-core-taxes.md).
+* [**Nationalism**](https://docs.nationalism.io)**:** Examines self-determination, [devolution, federalism and regional autonomy](https://docs.nationalism.io/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy) and [pluralism between and within political communities](https://docs.nationalism.io/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities). Read it for the political case behind assigning [the five core taxes](../introduction-and-scope/the-five-core-taxes.md) to distinct tiers of government—giving local and regional communities independent land-value revenue so they can govern themselves without depending on central transfers or funding institutions they disagree with.
 
 
 
-## Treasuries
+## Web3 Treasuries
 
-The [Treasuries resource](https://docs.treasuries.io/treasuries/purpose-and-responsibilities) examines how treasuries, including Web3 treasuries, should hold and spend shared funds. Its page on [funding responsibilities](https://docs.treasuries.io/web3-treasuries/funding-responsibilities) applies directly to how a network coin tax should be spent.
-
-
-
-## Contributionism
-
-[Contributionism](https://docs.contributionism.io) examines how organisations are owned and governed. Conventional shares usually have no expiry date. They can pay returns and carry voting control for as long as they exist, long after the contribution that earned them has ended, and they can be sold or inherited by people who never contributed. Contributionism argues that [contributions deserve rewards but not perpetual rights](https://docs.contributionism.io/reconsidering-perpetual-ownership/contributions-deserve-rewards-but-not-perpetual-rights), and proposes two changes:
-
-* **Temporary compensation rights.** A contribution earns a share of the organisation's surplus that ends after an agreed period or once an agreed total has been paid. See [compensation rights and temporary surplus-sharing](https://docs.contributionism.io/the-contributionist-framework/compensation-rights-and-temporary-surplus-sharing).
-* **Temporary governance rights.** Voting and decision-making rights expire after an agreed period or when agreed conditions are met, so that control stays with the people who are still contributing. See [governance rights and justified differences](https://docs.contributionism.io/the-contributionist-framework/governance-rights-and-justified-differences).
-
-The purpose is to prevent excessive unearned income: returns that continue from ownership alone, long after the contribution that justified them. [Issuance, duration, expiry and transfer](https://docs.contributionism.io/the-contributionist-framework/issuance-duration-expiry-and-transfer) sets out how such rights begin and end, and how payments already owed are protected.
-
-Untaxed land and money produce unearned income in the same way. A landowner collects rising rents and land values created by the surrounding community, and a large money balance can keep growing through low-risk returns without any new contribution. Land value taxes and money taxes reduce those returns across the economy, as temporary rights reduce perpetual returns within organisations. Both apply the same principle: rewards should follow contribution, and ownership alone should not provide an income forever. Moving the tax burden from work onto land and money brings the tax system into line with it. Contributionism discusses the link in its page on [land, money and wider economic reform](https://docs.contributionism.io/future-implications-and-broader-interpretations/relationship-to-land-money-and-wider-economic-reform).
-
-Contributionism's emphasis on [transparent priorities and accountable leadership](https://docs.contributionism.io/the-contributionist-framework/equal-treatment-transparent-priorities-and-accountable-leadership) also informs the reporting proposed for [the transition](../designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable.md).
+* [**Treasuries**](https://docs.web3treasuries.org)**:** Examines how shared treasuries, including Web3 network treasuries, should hold, allocate and account for public funds. Read it for the spending and governance framework behind [Web3 network coin taxes](../non-distortionary-taxes/web3-network-coin-taxes.md), including how network treasury revenue is released against milestones and paid directly to contributors.
 
 
 
 ## Each case stands on its own
 
-Evidence that a land tax works does not show that a monetary reform, a model of self-government or an organisational model is right, or the reverse. Each resource sets out its own reasoning, evidence and limitations, and each can be adopted without the others.
+Evidence for one reform does not show that another is right. Each resource sets out its own reasoning, evidence and limitations, and each can be adopted without the others.

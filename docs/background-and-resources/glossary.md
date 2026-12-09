@@ -1,7 +1,3 @@
----
-description: Definitions of the terms used across the resource.
----
-
 # Glossary
 
 These definitions describe how terms are used in this resource. Terms are listed alphabetically.

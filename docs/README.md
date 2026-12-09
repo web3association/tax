@@ -1,9 +1,3 @@
----
-description: >-
-  Why taxes on work and enterprise should be phased out, and how five core taxes
-  on land, natural resources, money, network coins and harm can replace them.
----
-
 # Overview
 
 <figure><img src=".gitbook/assets/tax-header.png" alt=""><figcaption></figcaption></figure>
@@ -28,7 +22,7 @@ The shift is gradual. Each step replaces part of a harmful tax with the same rev
 
 * **Introduction:** The argument at a glance, the five core taxes and which level of government is responsible for each, a simple worked example and answers to common questions.
 * **The main types of tax:** Why we tax and how taxes can be compared, then how each major tax works, from income tax and payroll contributions to VAT, property and inheritance taxes, the problems each creates and its long-term direction.
-* **Problems with distortionary taxes:** How taxes discourage useful activity, which do the most damage per pound raised, and how avoidance and mobile tax bases shift the burden onto people who can’t move.
+* **Problems with distortionary taxes:** How taxes discourage useful activity, which do the most damage per pound raised, and how avoidance and mobile tax bases shift the burden onto people who can't move.
 * **Non-distortionary taxes:** Why charges on land, money and Web3 network coins discourage only idle holding, how each would work, how they stop wealth concentrating and how much they could raise.
 * **Corrective and natural resource taxes:** Taxes designed to reduce harmful use, with evidence from tobacco and sugar, charges on natural resources, and linking the revenue to the services that deal with the harm.
 * **Designing a better tax mix:** The order in which harmful taxes are phased out, keeping the system fair to low incomes, and a gradual, accountable transition with a worked example.
@@ -41,6 +35,6 @@ The shift is gradual. Each step replaces part of a harmful tax with the same rev
 ## What is not covered
 
 * The right size of the state. The same principles apply whether total revenue rises or falls.
-* Tax advice, or any one country’s tax rules in detail. Examples draw mainly on the UK.
+* Tax advice, or any one country's tax rules in detail. Examples draw mainly on the UK.
 * The detailed design of land value taxes and holding charges on money, which the [Land](https://land.economy2.org) and [Money](https://money.economy2.org) resources partially cover in more detail.
 * Decisions about which public services should be provided, or at what level.

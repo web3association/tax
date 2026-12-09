@@ -6,13 +6,13 @@ description: >-
 
 # Web3 network coin taxes
 
-A Web3 network is shared digital infrastructure: a ledger maintained by independent operators, on which people can hold assets, trade, communicate and run applications. A holding charge on the network's own coin can fund that infrastructure and the open services built on it, much as a land value tax funds a town. The Money resource develops the design in [why apply demurrage to the network coin](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/why-apply-demurrage-to-the-network-coin).
+A Web3 network is shared digital infrastructure: a ledger maintained by independent operators, on which people can hold assets, trade, communicate and run applications. A holding charge on the network's own coin can fund that infrastructure and the open services built on it, much as a land value tax funds a town. The Money resource develops the design in [why apply demurrage to the network coin](https://money.economy2.org/web3-network-coins/why-apply-demurrage-to-the-network-coin).
 
 
 
 ## Who pays and who receives the proceeds?
 
-Coin holders fund the network treasury through a charge on balances. Transaction fees fall on users when they transact. Combining the two spreads costs between holders and active users. Receipts belong to the network treasury and should enter a national budget estimate only if an explicit arrangement transfers a share to government. Money sets out the [recommended collection and rate rules](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/recommended-demurrage-implementation).
+Coin holders fund the network treasury through a charge on balances. Transaction fees fall on users when they transact. Combining the two spreads costs between holders and active users. Receipts belong to the network treasury and should enter a national budget estimate only if an explicit arrangement transfers a share to government. Money sets out the [recommended collection and rate rules](https://money.economy2.org/web3-network-coins/recommended-demurrage-implementation).
 
 
 
@@ -20,7 +20,7 @@ Coin holders fund the network treasury through a charge on balances. Transaction
 
 At the same charge rate, two users holding the same balance for the same time contribute the same number of coins, even if one makes many more transactions. A reduced rate for qualifying uses shifts some of the funding burden towards holders who need liquid balances. Compare both the holding charge and any transaction fees when assessing who pays.
 
-The condition is also the same: people must keep using the network. A rival can copy open-source code, so the sustainable rate is limited by the value the network delivers. Deep liquidity, useful applications and reduced charges for productive positions keep demand steady, as the Money resource explains in [stable demand, incentives and network effects](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-network-coins/stable-demand-incentives-and-network-effects).
+The condition is also the same: people must keep using the network. A rival can copy open-source code, so the sustainable rate is limited by the value the network delivers. Deep liquidity, useful applications and reduced charges for productive positions keep demand steady, as the Money resource explains in [stable demand, incentives and network effects](https://money.economy2.org/web3-network-coins/stable-demand-incentives-and-network-effects).
 
 
 
@@ -58,6 +58,6 @@ The network crosses borders. Anyone with an internet connection can use it, pays
 
 ## Risks to manage
 
-* **Treasury capture.** A large recurring treasury attracts attempts to capture its spending. Funding should be released against milestones and paid directly to contributors, as the Treasuries resource discusses in [funding responsibilities](https://docs.treasuries.io/web3-treasuries/funding-responsibilities).
+* **Treasury capture.** A large recurring treasury attracts attempts to capture its spending. Funding should be released against milestones and paid directly to contributors, as the Treasuries resource discusses in [funding responsibilities](https://docs.web3treasuries.org).
 * **Competition from copies.** The charge must stay below the value the network delivers.
 * **Untested at scale.** No large network has yet run this model for long, so it should start at a low rate and rise only with evidence.

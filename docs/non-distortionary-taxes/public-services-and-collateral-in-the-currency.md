@@ -7,7 +7,7 @@ description: >-
 
 # Public services and collateral in the currency
 
-A government considering a minimum currency deposit for access to public services faces two decisions: which services the requirement covers and whether the charge collected on deposits justifies the cost to households. A refundable deposit remains the household’s asset. Only the holding charge paid into the budget counts as recurring tax revenue.
+A government considering a minimum currency deposit for access to public services faces two decisions: which services the requirement covers and whether the charge collected on deposits justifies the cost to households. A refundable deposit remains the household's asset. Only the holding charge paid into the budget counts as recurring tax revenue.
 
 A visitor bond or a deposit securing a contract has a different purpose. Drawing on it to settle an established claim pays the party entitled to compensation. That payment should be accounted for separately from general tax receipts.
 
@@ -19,7 +19,7 @@ A visitor bond or a deposit securing a contract has a different purpose. Drawing
 2. If an uncharged alternative is easy to hold, such as a fixed-supply token marketed as digital gold, people convert their income into it as soon as they are paid and keep almost nothing in the charged currency.
 3. The tax base shrinks to the few minutes where money is used between payments, and the currency loses the steady demand it needs to keep its value.
 
-Money explains [how collateral is held, valued and released](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-tokens/collateral-liquidity-and-public-services-deposits), including the risk that a position cannot be withdrawn when needed.
+Money explains [how collateral is held, valued and released](https://money.economy2.org/web3-tokens/collateral-liquidity-and-public-services-deposits), including the risk that a position cannot be withdrawn when needed.
 
 
 
@@ -58,7 +58,7 @@ A visitor who knows that misconduct will cost them money already held has a stro
 
 ## Collateral in contracts
 
-A private contract may also require security. The fiscal question is whether a pledged balance qualifies for a reduced rate and who receives any charge. Compensation paid to the other party should be recorded separately. Money covers [contract collateral and liquidity risks](https://app.gitbook.com/s/OnB92crYQkTffg469zYl/web3-tokens/collateral-liquidity-and-public-services-deposits).
+A private contract may also require security. The fiscal question is whether a pledged balance qualifies for a reduced rate and who receives any charge. Compensation paid to the other party should be recorded separately. Money covers [contract collateral and liquidity risks](https://money.economy2.org/web3-tokens/collateral-liquidity-and-public-services-deposits).
 
 
 
