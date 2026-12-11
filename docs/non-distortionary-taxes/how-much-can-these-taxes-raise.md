@@ -14,7 +14,7 @@ Land and other rent-bearing assets make up a large share of national wealth, so 
 
 In the UK, the Office for National Statistics' [national balance sheet](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/1995to2021) put land at more than 60 per cent of the country's £11.8 trillion net worth in 2021.
 
-In the US, the Land resource's [revenue estimates](https://app.gitbook.com/s/Ar0pOTMkNQuZqg8Mzkxb/policy-design-and-transition/revenue-potential-and-the-single-tax-proposal) apply an illustrative annual rent of 4–5 per cent to estimates of land's sale value. The result is roughly 5–10 per cent of GDP, against total US tax revenue of about 26 per cent of GDP in 2020.
+In the US, the Land resource's [revenue estimates](https://land.economy2.org/policy-design-and-transition/revenue-potential-and-the-single-tax-proposal) apply an illustrative annual rent of 4–5 per cent to estimates of land's sale value. The result is roughly 5–10 per cent of GDP, against total US tax revenue of about 26 per cent of GDP in 2020.
 
 These are measures of scale, not forecasts. Sale value is not annual rent, a new tax lowers sale values, and exemptions and relief reduce what is collected.
 

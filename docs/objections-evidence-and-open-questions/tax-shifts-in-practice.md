@@ -14,7 +14,7 @@ Several governments have moved revenue from damaging taxes towards land, rents o
 
 In 2012 the Australian Capital Territory began a [20-year programme](https://www.treasury.act.gov.au/__data/assets/pdf_file/0004/1370344/ACT-Tax-Reform-Program.pdf) to abolish stamp duty and insurance duty and replace them with general rates based on land value. Insurance duty has gone and stamp duty has been cut in stages, with first-home buyers largely exempted. The rates use unimproved land value within a wider system of charges, so they are not a pure land value tax, but the direction is the one this resource proposes.
 
-Progress has been slower than planned, and [critics argue](https://www.canberratimes.com.au/story/9303822/act-stamp-duty-phase-not-on-track-to-meet-timetable-review-says/) that rates have not risen enough to match the cuts in duty. It remains the only Australian government to have made a sustained shift from stamp duty to a broad property tax. The Land resource covers [the ACT and New South Wales](https://app.gitbook.com/s/Ar0pOTMkNQuZqg8Mzkxb/real-world-land-tax-systems/new-south-wales-and-the-act-valuation-and-tax-transition) in more detail.
+Progress has been slower than planned, and [critics argue](https://www.canberratimes.com.au/story/9303822/act-stamp-duty-phase-not-on-track-to-meet-timetable-review-says/) that rates have not risen enough to match the cuts in duty. It remains the only Australian government to have made a sustained shift from stamp duty to a broad property tax. The Land resource covers [the ACT and New South Wales](https://land.economy2.org/real-world-land-tax-systems/new-south-wales-and-the-act-valuation-and-tax-transition) in more detail.
 
 **Lesson:** a long, scheduled transition works, but needs a public measure of progress to stay on track.
 
@@ -46,7 +46,7 @@ British Columbia introduced a carbon tax in 2008, returned the revenue through t
 
 ## Pennsylvania: taxing land more than buildings
 
-Several Pennsylvania cities have taxed land at higher rates than buildings, Pittsburgh for most of the twentieth century. The Land resource examines [their record and the reversals](https://app.gitbook.com/s/Ar0pOTMkNQuZqg8Mzkxb/real-world-land-tax-systems/pennsylvania-split-rate-taxation-and-development).
+Several Pennsylvania cities have taxed land at higher rates than buildings, Pittsburgh for most of the twentieth century. The Land resource examines [their record and the reversals](https://land.economy2.org/real-world-land-tax-systems/pennsylvania-split-rate-taxation-and-development).
 
 
 

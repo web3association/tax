@@ -1,0 +1,304 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Tax",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#346DDB",
+    "light": "#346DDB",
+    "dark": "#346DDB"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Tax",
+        "pages": [
+          "overview",
+          "foreword-and-disclaimers"
+        ]
+      },
+      {
+        "group": "Introduction",
+        "pages": [
+          "introduction-and-scope/argument-and-scope",
+          "introduction-and-scope/the-five-core-taxes",
+          "introduction-and-scope/a-simple-worked-example",
+          "introduction-and-scope/common-questions"
+        ]
+      },
+      {
+        "group": "The main types of tax",
+        "pages": [
+          "the-main-types-of-tax/why-we-tax",
+          "the-main-types-of-tax/how-to-compare-taxes",
+          "the-main-types-of-tax/taxes-on-personal-income",
+          "the-main-types-of-tax/payroll-taxes-and-social-insurance-contributions",
+          "the-main-types-of-tax/taxes-on-company-profits",
+          "the-main-types-of-tax/taxes-on-investment-income-and-capital-gains",
+          "the-main-types-of-tax/taxes-on-spending-vat-and-sales-taxes",
+          "the-main-types-of-tax/taxes-on-property-and-transactions",
+          "the-main-types-of-tax/taxes-on-wealth-inheritance-and-gifts",
+          "the-main-types-of-tax/tariffs-and-excise-duties",
+          "the-main-types-of-tax/taxes-at-a-glance"
+        ]
+      },
+      {
+        "group": "Problems with distortionary taxes",
+        "pages": [
+          "problems-with-distortionary-taxes/how-taxes-discourage-what-we-want-more-of",
+          "problems-with-distortionary-taxes/which-distortions-matter-most",
+          "problems-with-distortionary-taxes/avoidance-complexity-and-mobile-tax-bases",
+          "problems-with-distortionary-taxes/what-existing-taxes-get-right"
+        ]
+      },
+      {
+        "group": "Non-distortionary taxes",
+        "pages": [
+          "non-distortionary-taxes/what-makes-a-tax-non-distortionary",
+          "non-distortionary-taxes/land-value-taxation",
+          "non-distortionary-taxes/holding-charges-on-money",
+          "non-distortionary-taxes/public-services-and-collateral-in-the-currency",
+          "non-distortionary-taxes/web3-network-coin-taxes",
+          "non-distortionary-taxes/preventing-wealth-from-concentrating-in-land-and-money",
+          "non-distortionary-taxes/how-much-can-these-taxes-raise"
+        ]
+      },
+      {
+        "group": "Corrective and natural resource taxes",
+        "pages": [
+          "corrective-and-natural-resource-taxes/when-prices-leave-out-costs",
+          "corrective-and-natural-resource-taxes/tobacco-duties-and-smoking",
+          "corrective-and-natural-resource-taxes/sugar-and-sugary-drinks",
+          "corrective-and-natural-resource-taxes/alcohol-carbon-pollution-and-congestion",
+          "corrective-and-natural-resource-taxes/natural-resource-taxes",
+          "corrective-and-natural-resource-taxes/personal-choices-and-the-fair-funding-of-public-services",
+          "corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue",
+          "corrective-and-natural-resource-taxes/regressivity-paternalism-and-other-limits"
+        ]
+      },
+      {
+        "group": "Designing a better tax mix",
+        "pages": [
+          "designing-a-better-tax-mix/an-order-of-preference-for-tax-bases",
+          "designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes",
+          "designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable",
+          "designing-a-better-tax-mix/a-worked-tax-shift"
+        ]
+      },
+      {
+        "group": "Evidence and open questions",
+        "pages": [
+          "objections-evidence-and-open-questions/what-the-research-establishes",
+          "objections-evidence-and-open-questions/tax-shifts-in-practice"
+        ]
+      },
+      {
+        "group": "Background",
+        "pages": [
+          "background/a-short-history-of-tax-thinking"
+        ]
+      },
+      {
+        "group": "Resources",
+        "pages": [
+          "background-and-resources/connections-to-land-money-and-organisational-reform",
+          "background-and-resources/glossary",
+          "background-and-resources/resources-and-further-reading"
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/docs",
+      "destination": "/overview"
+    },
+    {
+      "source": "/docs/overview",
+      "destination": "/overview"
+    },
+    {
+      "source": "/docs/foreword-and-disclaimers",
+      "destination": "/foreword-and-disclaimers"
+    },
+    {
+      "source": "/docs/introduction-and-scope/argument-and-scope",
+      "destination": "/introduction-and-scope/argument-and-scope"
+    },
+    {
+      "source": "/docs/introduction-and-scope/the-five-core-taxes",
+      "destination": "/introduction-and-scope/the-five-core-taxes"
+    },
+    {
+      "source": "/docs/introduction-and-scope/a-simple-worked-example",
+      "destination": "/introduction-and-scope/a-simple-worked-example"
+    },
+    {
+      "source": "/docs/introduction-and-scope/common-questions",
+      "destination": "/introduction-and-scope/common-questions"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/why-we-tax",
+      "destination": "/the-main-types-of-tax/why-we-tax"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/how-to-compare-taxes",
+      "destination": "/the-main-types-of-tax/how-to-compare-taxes"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/taxes-on-personal-income",
+      "destination": "/the-main-types-of-tax/taxes-on-personal-income"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/payroll-taxes-and-social-insurance-contributions",
+      "destination": "/the-main-types-of-tax/payroll-taxes-and-social-insurance-contributions"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/taxes-on-company-profits",
+      "destination": "/the-main-types-of-tax/taxes-on-company-profits"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/taxes-on-investment-income-and-capital-gains",
+      "destination": "/the-main-types-of-tax/taxes-on-investment-income-and-capital-gains"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/taxes-on-spending-vat-and-sales-taxes",
+      "destination": "/the-main-types-of-tax/taxes-on-spending-vat-and-sales-taxes"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/taxes-on-property-and-transactions",
+      "destination": "/the-main-types-of-tax/taxes-on-property-and-transactions"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/taxes-on-wealth-inheritance-and-gifts",
+      "destination": "/the-main-types-of-tax/taxes-on-wealth-inheritance-and-gifts"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/tariffs-and-excise-duties",
+      "destination": "/the-main-types-of-tax/tariffs-and-excise-duties"
+    },
+    {
+      "source": "/docs/the-main-types-of-tax/taxes-at-a-glance",
+      "destination": "/the-main-types-of-tax/taxes-at-a-glance"
+    },
+    {
+      "source": "/docs/problems-with-distortionary-taxes/how-taxes-discourage-what-we-want-more-of",
+      "destination": "/problems-with-distortionary-taxes/how-taxes-discourage-what-we-want-more-of"
+    },
+    {
+      "source": "/docs/problems-with-distortionary-taxes/which-distortions-matter-most",
+      "destination": "/problems-with-distortionary-taxes/which-distortions-matter-most"
+    },
+    {
+      "source": "/docs/problems-with-distortionary-taxes/avoidance-complexity-and-mobile-tax-bases",
+      "destination": "/problems-with-distortionary-taxes/avoidance-complexity-and-mobile-tax-bases"
+    },
+    {
+      "source": "/docs/problems-with-distortionary-taxes/what-existing-taxes-get-right",
+      "destination": "/problems-with-distortionary-taxes/what-existing-taxes-get-right"
+    },
+    {
+      "source": "/docs/non-distortionary-taxes/what-makes-a-tax-non-distortionary",
+      "destination": "/non-distortionary-taxes/what-makes-a-tax-non-distortionary"
+    },
+    {
+      "source": "/docs/non-distortionary-taxes/land-value-taxation",
+      "destination": "/non-distortionary-taxes/land-value-taxation"
+    },
+    {
+      "source": "/docs/non-distortionary-taxes/holding-charges-on-money",
+      "destination": "/non-distortionary-taxes/holding-charges-on-money"
+    },
+    {
+      "source": "/docs/non-distortionary-taxes/public-services-and-collateral-in-the-currency",
+      "destination": "/non-distortionary-taxes/public-services-and-collateral-in-the-currency"
+    },
+    {
+      "source": "/docs/non-distortionary-taxes/web3-network-coin-taxes",
+      "destination": "/non-distortionary-taxes/web3-network-coin-taxes"
+    },
+    {
+      "source": "/docs/non-distortionary-taxes/preventing-wealth-from-concentrating-in-land-and-money",
+      "destination": "/non-distortionary-taxes/preventing-wealth-from-concentrating-in-land-and-money"
+    },
+    {
+      "source": "/docs/non-distortionary-taxes/how-much-can-these-taxes-raise",
+      "destination": "/non-distortionary-taxes/how-much-can-these-taxes-raise"
+    },
+    {
+      "source": "/docs/corrective-and-natural-resource-taxes/when-prices-leave-out-costs",
+      "destination": "/corrective-and-natural-resource-taxes/when-prices-leave-out-costs"
+    },
+    {
+      "source": "/docs/corrective-and-natural-resource-taxes/tobacco-duties-and-smoking",
+      "destination": "/corrective-and-natural-resource-taxes/tobacco-duties-and-smoking"
+    },
+    {
+      "source": "/docs/corrective-and-natural-resource-taxes/sugar-and-sugary-drinks",
+      "destination": "/corrective-and-natural-resource-taxes/sugar-and-sugary-drinks"
+    },
+    {
+      "source": "/docs/corrective-and-natural-resource-taxes/alcohol-carbon-pollution-and-congestion",
+      "destination": "/corrective-and-natural-resource-taxes/alcohol-carbon-pollution-and-congestion"
+    },
+    {
+      "source": "/docs/corrective-and-natural-resource-taxes/natural-resource-taxes",
+      "destination": "/corrective-and-natural-resource-taxes/natural-resource-taxes"
+    },
+    {
+      "source": "/docs/corrective-and-natural-resource-taxes/personal-choices-and-the-fair-funding-of-public-services",
+      "destination": "/corrective-and-natural-resource-taxes/personal-choices-and-the-fair-funding-of-public-services"
+    },
+    {
+      "source": "/docs/corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue",
+      "destination": "/corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue"
+    },
+    {
+      "source": "/docs/corrective-and-natural-resource-taxes/regressivity-paternalism-and-other-limits",
+      "destination": "/corrective-and-natural-resource-taxes/regressivity-paternalism-and-other-limits"
+    },
+    {
+      "source": "/docs/designing-a-better-tax-mix/an-order-of-preference-for-tax-bases",
+      "destination": "/designing-a-better-tax-mix/an-order-of-preference-for-tax-bases"
+    },
+    {
+      "source": "/docs/designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes",
+      "destination": "/designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes"
+    },
+    {
+      "source": "/docs/designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable",
+      "destination": "/designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable"
+    },
+    {
+      "source": "/docs/designing-a-better-tax-mix/a-worked-tax-shift",
+      "destination": "/designing-a-better-tax-mix/a-worked-tax-shift"
+    },
+    {
+      "source": "/docs/objections-evidence-and-open-questions/what-the-research-establishes",
+      "destination": "/objections-evidence-and-open-questions/what-the-research-establishes"
+    },
+    {
+      "source": "/docs/objections-evidence-and-open-questions/tax-shifts-in-practice",
+      "destination": "/objections-evidence-and-open-questions/tax-shifts-in-practice"
+    },
+    {
+      "source": "/docs/background/a-short-history-of-tax-thinking",
+      "destination": "/background/a-short-history-of-tax-thinking"
+    },
+    {
+      "source": "/docs/background-and-resources/connections-to-land-money-and-organisational-reform",
+      "destination": "/background-and-resources/connections-to-land-money-and-organisational-reform"
+    },
+    {
+      "source": "/docs/background-and-resources/glossary",
+      "destination": "/background-and-resources/glossary"
+    },
+    {
+      "source": "/docs/background-and-resources/resources-and-further-reading",
+      "destination": "/background-and-resources/resources-and-further-reading"
+    }
+  ]
+}

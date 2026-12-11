@@ -66,7 +66,7 @@ Publish the timetable for every reduction alongside the charges that replace it.
 
 ## Announce early
 
-Because land prices respond to expected future taxes, announcing the full schedule at the start spreads the effect on prices over time rather than delivering it in one shock. A faster timetable concentrates that effect, so it needs stronger protection for recent buyers, as the next section describes. The Land resource covers [phasing land reform](https://app.gitbook.com/s/Ar0pOTMkNQuZqg8Mzkxb/policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks) in detail.
+Because land prices respond to expected future taxes, announcing the full schedule at the start spreads the effect on prices over time rather than delivering it in one shock. A faster timetable concentrates that effect, so it needs stronger protection for recent buyers, as the next section describes. The Land resource covers [phasing land reform](https://land.economy2.org/policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks) in detail.
 
 
 
