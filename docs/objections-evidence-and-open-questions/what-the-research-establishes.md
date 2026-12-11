@@ -25,7 +25,7 @@ The argument of this resource rests on findings of different strength. Some are 
 ## Supported but contested
 
 * **The ranking of taxes by growth effect.** That property taxes do least harm holds up well; the order of the others is [disputed](../problems-with-distortionary-taxes/which-distortions-matter-most.md).
-* **How much land taxes speed development and affect rents in practice.** Pennsylvania's experience is broadly positive, but Danish studies reach [conflicting estimates](https://app.gitbook.com/s/Ar0pOTMkNQuZqg8Mzkxb/the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation).
+* **How much land taxes speed development and affect rents in practice.** Pennsylvania's experience is broadly positive, but Danish studies reach [conflicting estimates](https://land.economy2.org/the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation).
 * **Health outcomes from sugar taxes.** The fall in obesity among girls in England is an association rather than proof.
 * **The lifetime fiscal effect of smoking**, which depends on how earlier deaths are counted.
 

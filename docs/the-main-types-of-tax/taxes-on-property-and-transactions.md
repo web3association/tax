@@ -26,7 +26,7 @@ An annual charge on the value of land and the buildings on it. Examples include 
 
 **Their problems**
 
-* **They tax buildings as well as land.** Extending, improving or building on a site raises the bill, so the tax penalises the investment a town needs. The [Land resource](https://app.gitbook.com/s/Ar0pOTMkNQuZqg8Mzkxb/problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding) sets out how this works.
+* **They tax buildings as well as land.** Extending, improving or building on a site raises the bill, so the tax penalises the investment a town needs. The [Land resource](https://land.economy2.org/problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding) sets out how this works.
 * **Valuations go stale.** Council tax in England is still based on property values from April 1991, and the most expensive band pays only three times the cheapest. Owners of high-value homes pay a small share of their property's value.
 
 

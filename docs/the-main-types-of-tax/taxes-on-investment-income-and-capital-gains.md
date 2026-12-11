@@ -34,7 +34,7 @@ Most systems exempt large categories: pension savings, tax-free savings accounts
 
 **They lock in owners.** Because gains are taxed only on sale, owners can defer tax by holding on. In the UK, gains held until death escape capital gains tax altogether. Assets stay with owners who would otherwise sell them to people who could use them better.
 
-**The base is patchy.** Exemptions for homes and pensions mean the largest stores of wealth for most households are lightly taxed. Rising land values inside homes are largely untaxed, a gap the [Land resource](https://app.gitbook.com/s/Ar0pOTMkNQuZqg8Mzkxb/problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality) examines.
+**The base is patchy.** Exemptions for homes and pensions mean the largest stores of wealth for most households are lightly taxed. Rising land values inside homes are largely untaxed, a gap the [Land resource](https://land.economy2.org/problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality) examines.
 
 
 
