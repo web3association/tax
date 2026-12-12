@@ -11,7 +11,7 @@ A government considering a minimum currency deposit for access to public service
 
 A visitor bond or a deposit securing a contract has a different purpose. Drawing on it to settle an established claim pays the party entitled to compensation. That payment should be accounted for separately from general tax receipts.
 
-
+<br>
 
 ## The problem it solves
 
@@ -21,7 +21,7 @@ A visitor bond or a deposit securing a contract has a different purpose. Drawing
 
 Money explains [how collateral is held, valued and released](https://money.economy2.org/web3-tokens/collateral-liquidity-and-public-services-deposits), including the risk that a position cannot be withdrawn when needed.
 
-
+<br>
 
 ## The proposal
 
@@ -29,19 +29,19 @@ Under the proposal, an adult registering for the full range of services would ho
 
 A participant could withdraw the deposit on leaving the scheme, subject to any outstanding claim. The policy would need to say who bears a loss and how access continues if a qualifying provider delays withdrawal or fails.
 
-
+<br>
 
 ## Revenue and household costs
 
 For example, 10,000 participants each holding £500 at a reduced annual charge of 2 per cent would generate about £100,000 a year before relief and administration. The £5 million deposited would still belong to participants. If households would otherwise have held some of that money at a higher rate, count only the change in receipts when assessing the proposal.
 
-
+<br>
 
 ## A second role: security deposits
 
 A deposit held in a known place and a known currency can also guarantee good conduct. If its holder causes damage, breaks a contract or commits an offence, the deposit pays for what follows. People already accept security of this kind: tenants pay deposits against damage, courts grant bail against a sum of money, and contractors post performance bonds. A deposit in the currency does the same job while staying productive, because it remains lent or provided as liquidity until it is needed.
 
-
+<br>
 
 ## Visitors and non-residents
 
@@ -54,13 +54,13 @@ Tourists, business visitors and other non-residents use roads, policing, courts 
 
 A visitor who knows that misconduct will cost them money already held has a strong reason to avoid it, and the cost of enforcing the law against a visitor falls on the visitor rather than on residents. In 2025 the United States began a [pilot](https://www.jurist.org/news/2025/08/us-launches-pilot-program-requiring-bond-payment-for-business-and-tourist-visa-applicants/) requiring some visitor-visa applicants to post a refundable bond of up to $15,000, returned when they leave on time. A deposit in the currency works the same way, but the money is put to use rather than left idle.
 
-
+<br>
 
 ## Collateral in contracts
 
 A private contract may also require security. The fiscal question is whether a pledged balance qualifies for a reduced rate and who receives any charge. Compensation paid to the other party should be recorded separately. Money covers [contract collateral and liquidity risks](https://money.economy2.org/web3-tokens/collateral-liquidity-and-public-services-deposits).
 
-
+<br>
 
 ## Which money qualifies
 
@@ -68,7 +68,7 @@ Each nation decides which forms of money count as collateral in public-services 
 
 This protects the qualifying money from being easily replaced. Every deposit and secured contract creates demand that an uncharged alternative cannot meet. People cannot avoid the money tax or the network coin tax simply by holding something else, because the security that public services, visits and contracts require must be held in the qualifying forms. The more of a nation's economic life that runs on secured contracts, the steadier the demand for its currency and the coins it recognises.
 
-
+<br>
 
 ## Designing it fairly
 
@@ -80,13 +80,13 @@ This protects the qualifying money from being easily replaced. Every deposit and
 * **Only a court or an agreed process can take a security deposit.** A deposit is drawn on only after a court decision, or the dispute process a contract sets out, never at an official's discretion.
 * **Visitor deposits are proportionate and published**, so they do not deter ordinary tourism and business, and they are returned promptly on departure.
 
-
+<br>
 
 ## Access for households without savings
 
 A uniform minimum can cost a low-income household more in practice because it ties up a larger share of its available cash. Before introducing it, set out how a resident with no savings registers, what happens while a dividend builds up the balance, and how a resident challenges a suspension. Include the cost of those protections in the budget.
 
-
+<br>
 
 ## Questions to settle
 

@@ -8,7 +8,7 @@ description: >-
 
 Social security contributions were the largest single category of tax in the OECD in 2023, at [25.5 per cent of revenue](https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en/full-report/tax-levels-and-tax-structures-1965-2024_2033f3ea.html). They fund pensions, unemployment benefits and, in many countries, health insurance. Because they fall only on earnings from work, they are in effect a second tax on jobs.
 
-
+<br>
 
 ## How they work
 
@@ -16,7 +16,7 @@ Contributions are charged as a percentage of wages. Employees pay a share throug
 
 In the UK, employees and employers pay National Insurance contributions. Employees' contributions build entitlement to the state pension and some other benefits.
 
-
+<br>
 
 ## What they do well
 
@@ -24,7 +24,7 @@ In the UK, employees and employers pay National Insurance contributions. Employe
 * **They pool risk across a working life.** Contributions in good years fund support in illness, unemployment and old age.
 * **They are cheap to collect.** Employers deduct and pay them alongside income tax.
 
-
+<br>
 
 ## Their problems
 
@@ -36,7 +36,7 @@ In the UK, employees and employers pay National Insurance contributions. Employe
 
 **The employer's share is hidden.** Workers rarely see it on their payslip, so its cost is less visible than income tax at the same rate.
 
-
+<br>
 
 ## Long-term direction
 

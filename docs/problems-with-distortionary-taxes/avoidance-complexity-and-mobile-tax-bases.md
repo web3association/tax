@@ -8,7 +8,7 @@ description: >-
 
 A tax is only as good as its collection. Bases that can be relabelled, moved or hidden lose revenue, and the burden shifts onto people who cannot do the same. Each relief added to stop one problem tends to create a new route for avoidance.
 
-
+<br>
 
 ## Avoidance and evasion
 
@@ -21,13 +21,13 @@ Common routes include:
 * **Moving.** Changing residence, or holding assets through companies and trusts in other jurisdictions.
 * **Timing.** Delaying sales to defer gains, or bringing them forward ahead of a rate rise.
 
-
+<br>
 
 ## Who ends up paying
 
 The people with the most scope to avoid tax are those with mobile income and access to advice. Employees paid through payroll and households spending locally have little scope. Each pound avoided at the top is made up elsewhere, by higher rates on the people least able to move.
 
-
+<br>
 
 ## How complexity builds
 
@@ -38,7 +38,7 @@ The people with the most scope to avoid tax are those with mobile income and acc
 
 The result is a system that absorbs the time of skilled advisers and officials while still leaking revenue.
 
-
+<br>
 
 ## Bases that resist avoidance
 

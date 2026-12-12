@@ -8,7 +8,7 @@ description: >-
 
 Taxes differ widely in their hidden cost. The difference depends mainly on how easily people can reduce, hide or move what is taxed. Where they can, the base shrinks and the loss is large. Where they cannot, it is small.
 
-
+<br>
 
 ## How responsive is the base?
 
@@ -16,7 +16,7 @@ Taxes differ widely in their hidden cost. The difference depends mainly on how e
 * **Moderately responsive:** ordinary wages and broad consumption. Most people keep working when taxes rise, but some work fewer hours or not at all.
 * **Barely responsive:** land, which cannot be produced, hidden or moved.
 
-
+<br>
 
 ## What the rankings show
 
@@ -26,13 +26,13 @@ Two strands of research rank the major taxes.
 
 **Efficiency.** Australian Treasury modelling ranked [stamp duty on property transfers and company income tax](https://treasury.gov.au/publication/understanding-the-economy-wide-efficiency-and-incidence-of-major-australian-taxes) as the least efficient of the country's major taxes and a broad-based land tax as the most efficient.
 
-
+<br>
 
 ## How much weight the rankings bear
 
 The rankings come from models and cross-country statistics, and the middle of the order is disputed. A [re-examination by Xing](https://oxfordtax.sbs.ox.ac.uk/sitefiles/wp1120.pdf) found that the ordering of consumption, personal and corporate taxes did not hold up across specifications. The finding that did hold is the one this resource relies on: shifting revenue towards property taxes is associated with higher long-run income.
 
-
+<br>
 
 ## What the revenue funds matters too
 

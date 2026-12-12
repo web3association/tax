@@ -8,7 +8,7 @@ description: >-
 
 The goal of this resource is to remove, over time, the taxes that do most harm, and to raise public revenue instead from five core taxes on land, natural resources, money, network coins and harmful activities. The change is gradual, but its direction is fixed: keep going until the harmful taxes can be removed wherever the core taxes can carry the load.
 
-
+<br>
 
 ## Where the system ends up
 
@@ -24,7 +24,7 @@ A mature system relies on five core taxes, with responsibility for each given to
 
 Any level can return part of its revenue as a **dividend**, which can differ between regions. Broad taxes such as VAT remain only if, and for as long as, the core taxes fall short.
 
-
+<br>
 
 ## What each core tax could fund
 
@@ -34,7 +34,7 @@ Each core tax funds the responsibilities of the level that collects it, and each
 
 **Corrective taxes are the exception.** They are not meant to be a large or secure source of revenue. When a corrective tax works, use falls and its revenue falls with it, which is a success rather than a shortfall. Their revenue should therefore be tied firmly to the services that deal with the harm, and to rebates for those who bear the tax, not to services that need steady funding. The land, money and network coin taxes fall on bases that do not shrink in this way, so they provide the steady revenue that public services rely on. Natural resource revenue sits between the two. It is steadier than corrective revenue but still volatile, and non-renewable revenue runs out, which is why part of it is [saved](../corrective-and-natural-resource-taxes/natural-resource-taxes.md).
 
-
+<br>
 
 [**Land value tax**](../non-distortionary-taxes/land-value-taxation.md)**: services that make a place valuable, and support for its residents**
 
@@ -52,7 +52,7 @@ Good schools, transport, safety and parks are reflected in the value of nearby l
 * Healthcare, adult social care and public health, where the region provides them
 * A regional or local dividend, which can be higher where a community has made its area more valuable
 
-
+<br>
 
 [**Money tax**](../non-distortionary-taxes/holding-charges-on-money.md)**: responsibilities the whole nation shares**
 
@@ -76,7 +76,7 @@ Only where the regions agree to share:
 * Baseline funding for poorer regions
 * A small equal dividend for every resident
 
-
+<br>
 
 [**Web3 network coin tax**](../non-distortionary-taxes/web3-network-coin-taxes.md)**: shared digital infrastructure and global public goods**
 
@@ -88,7 +88,7 @@ A network serves users everywhere, so its tax funds infrastructure that no singl
 * Open-source tools, shared standards and developer education
 * Global public goods, such as open scientific and medical research, open data and environmental projects
 
-
+<br>
 
 [**Natural resource taxes**](../corrective-and-natural-resource-taxes/natural-resource-taxes.md)**: the value of nature and the cost of using it**
 
@@ -102,7 +102,7 @@ Resource revenue is volatile and, for non-renewable resources, temporary. It sui
 * Research into substitutes, efficiency and recycling
 * A resource dividend, such as the one Alaska pays from its oil revenue
 
-
+<br>
 
 [**Corrective taxes**](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md)**: services that deal with the harm**
 
@@ -115,7 +115,7 @@ Regions and localities decide how to use the revenue within the national framewo
 * **Congestion charges:** public transport, walking and cycling
 * **Pollution charges:** clean-up, monitoring and treating the health effects
 
-
+<br>
 
 **Areas funded by more than one tax**
 
@@ -128,7 +128,7 @@ Regions and localities decide how to use the revenue within the national framewo
 | Environment          | **Natural resource taxes:** conservation and limits on use. **Carbon and pollution taxes:** clean-up and adaptation. **Land value tax:** parks and local flood protection.                                                                                                                              |
 | Social protection    | **Land value tax:** support for unemployment, disability and low incomes through regional structures, and a regional dividend. **Natural resource taxes:** a resource dividend. **Corrective taxes:** rebates. **Money tax:** optionally, state pensions and a small equal dividend for every resident. |
 
-
+<br>
 
 ## What goes, and in what order
 
@@ -146,7 +146,7 @@ Each tax below is removed before the one after it. Large taxes are reduced over 
 
 Tariffs can go at any stage. Wealth and inheritance taxes become less necessary once land and money are charged directly.
 
-
+<br>
 
 ## Why this order
 
@@ -158,7 +158,7 @@ Tariffs can go at any stage. Wealth and inheritance taxes become less necessary 
 * **Progressivity is never lost.** Income tax, the main progressive tax today, goes late, after land and money charges and dividends are in place to do that job.
 * **Rent-seeking platforms are taxed until they are replaced.** Keeping corporation tax on large international and platform companies narrows their advantage over open networks and speeds the change.
 
-
+<br>
 
 ## Three tests for every step
 
@@ -170,7 +170,7 @@ Each reduction goes ahead only when the previous step has passed three tests:
 
 If a test is not met, the next step waits. The direction does not change.
 
-
+<br>
 
 ## How fast
 

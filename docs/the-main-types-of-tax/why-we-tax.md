@@ -8,7 +8,7 @@ description: >-
 
 Taxes pay for things people rely on but cannot easily buy for themselves, and they spread risks that would ruin an individual but are manageable across a population. How a tax is judged depends on which of these jobs it is doing and which idea of fairness applies.
 
-
+<br>
 
 ## What taxes pay for
 
@@ -20,7 +20,7 @@ Taxes pay for things people rely on but cannot easily buy for themselves, and th
 
 **Correcting prices.** Some taxes exist mainly to change behaviour, by adding to the price of a product the costs it imposes on others. These are [corrective taxes](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md).
 
-
+<br>
 
 ## Three ideas of fairness
 
@@ -32,7 +32,7 @@ The resource uses three ideas of what makes a tax fair.
 
 The three can conflict. Tobacco duty fits the third idea but takes a larger share of income from smokers on low incomes, which conflicts with the first. Good design states which idea a tax serves and compensates where it falls short of the others.
 
-
+<br>
 
 ## Funding and access are separate decisions
 

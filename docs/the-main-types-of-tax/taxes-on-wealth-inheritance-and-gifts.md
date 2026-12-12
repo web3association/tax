@@ -8,7 +8,7 @@ description: >-
 
 Taxes on wealth aim at concentrated and unearned advantage, which makes them attractive on grounds of fairness. In practice they raise little, because the wealth they target is hard to value and easy to move or shelter.
 
-
+<br>
 
 ## How they work
 
@@ -16,7 +16,7 @@ Taxes on wealth aim at concentrated and unearned advantage, which makes them att
 
 The UK charges inheritance tax at 40 per cent on estates above a tax-free threshold, with gifts made more than seven years before death exempt.
 
-
+<br>
 
 ## What they do well
 
@@ -24,7 +24,7 @@ The UK charges inheritance tax at 40 per cent on estates above a tax-free thresh
 * **Reach unearned advantage.** People who inherit did nothing to earn what they receive, so an inheritance tax interferes little with effort.
 * **Support equal opportunity.** Large inheritances entrench advantage across generations.
 
-
+<br>
 
 ## Their problems
 
@@ -36,7 +36,7 @@ The UK charges inheritance tax at 40 per cent on estates above a tax-free thresh
 
 **Small yields.** The number of OECD countries with a net wealth tax fell from twelve in 1990 to four in 2017, according to the [OECD's review](https://www.oecd.org/en/publications/the-role-and-design-of-net-wealth-taxes-in-the-oecd_9789264290303-en.html). The review found a stronger case for a well-designed inheritance tax than for a net wealth tax.
 
-
+<br>
 
 ## The land connection
 

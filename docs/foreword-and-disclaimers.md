@@ -6,7 +6,7 @@ I created this resource to bring together the ideas most relevant to fixing our 
 
 _George Lovegrove_
 
-
+<br>
 
 ## Disclaimers
 

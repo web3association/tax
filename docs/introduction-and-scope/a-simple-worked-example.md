@@ -8,7 +8,7 @@ description: >-
 
 A town needs an extra £1,000 a year for its health clinic. It can raise the money in three ways. The figures are illustrative, but the pattern holds for real taxes.
 
-
+<br>
 
 ## Option 1: a higher tax on wages
 
@@ -20,7 +20,7 @@ The town raises its tax on earnings until it collects another £1,000.
 
 The lost shift is a cost on top of the £1,000. Multiplied across many workers and decisions, it is the hidden cost of taxing work.
 
-
+<br>
 
 ## Option 2: an annual charge on land value
 
@@ -32,7 +32,7 @@ The town charges £1,000 a year on the value of its land, excluding buildings. B
 
 No useful activity is lost. If anything, the plot is more likely to be used.
 
-
+<br>
 
 ## Option 3: a higher tax on tobacco
 
@@ -42,7 +42,7 @@ The town raises tobacco duty until it brings in another £1,000.
 2. Here the lost activity is the point. Less smoking means less second-hand smoke and fewer smoking-related illnesses for the clinic to treat.
 3. Smokers pay, and those on low incomes pay the largest share of their income. As smoking falls, the revenue falls too.
 
-
+<br>
 
 ## Comparing the three
 

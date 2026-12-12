@@ -8,7 +8,7 @@ description: >-
 
 A tax distorts when it discourages something valuable, such as work, saving, building or exchange. A tax that discourages nothing valuable raises revenue without the hidden cost described in the previous section. Taxes on land, on national money and on Web3 network coins meet that test.
 
-
+<br>
 
 ## What land and money have in common
 
@@ -16,7 +16,7 @@ A tax distorts when it discourages something valuable, such as work, saving, bui
 2. **Both charges fall on holding, not on producing.** Nobody has to work less, invest less or trade less to reduce the total collected.
 3. **The only thing discouraged is idle holding.** A site left empty and a balance left idle both block activity that others could undertake. Discouraging idleness is not a loss.
 
-
+<br>
 
 ## How each reaches that result
 
@@ -26,7 +26,7 @@ A tax distorts when it discourages something valuable, such as work, saving, bui
 
 **Network coins.** The same holds for a Web3 network's own coin. Its supply is set by the protocol, every coin is always held by someone, and the charge discourages only idle holding. See [Web3 network coin taxes](web3-network-coin-taxes.md).
 
-
+<br>
 
 ## The one difference: a condition on money
 
@@ -36,19 +36,19 @@ Money and network coins have substitutes: other currencies, other networks and a
 
 For national money, linking full access to public services to a productive deposit in the currency secures that condition, as [public services and collateral in the currency](public-services-and-collateral-in-the-currency.md) explains. For network coins, the network's usefulness and reduced charges for productive positions do the same job.
 
-
+<br>
 
 ## Needed, not just tolerable
 
 Land and money are also the assets in which wealth concentrates, because they can be accumulated without limit and held at little cost. Charging them is therefore not only less harmful than taxing work: it is what keeps a system without income and capital taxes fair. See [preventing wealth from concentrating in land and money](preventing-wealth-from-concentrating-in-land-and-money.md).
 
-
+<br>
 
 ## The other two core taxes are meant to distort
 
 Not every core tax aims to leave behaviour unchanged. [Natural resource taxes](../corrective-and-natural-resource-taxes/natural-resource-taxes.md) and [corrective taxes](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md) are desirable distortions: they reduce the use of finite resources and harmful products, which society wants less of. They are judged by a different test: not whether they change behaviour, but whether the change is worth having.
 
-
+<br>
 
 ## Efficiency is not the only test
 

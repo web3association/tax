@@ -8,7 +8,7 @@ description: >-
 
 Personal income tax is the main way most rich countries match tax to ability to pay. It raises around a quarter of OECD tax revenue. Its weakness is that the more it raises, the more it discourages the work it taxes.
 
-
+<br>
 
 ## How it works
 
@@ -18,7 +18,7 @@ The **average rate** is the share of total income paid in tax. The **marginal ra
 
 For employees, employers deduct the tax from pay and send it to the tax authority. In the UK this is called Pay As You Earn.
 
-
+<br>
 
 ## What it does well
 
@@ -26,7 +26,7 @@ For employees, employers deduct the tax from pay and send it to the tax authorit
 * **Matches ability to pay.** Allowances and rising rates mean people with more income pay a larger share of it.
 * **Is hard to evade for employees.** Tax deducted by employers leaves little room for under-reporting.
 
-
+<br>
 
 ## Its problems
 
@@ -36,7 +36,7 @@ For employees, employers deduct the tax from pay and send it to the tax authorit
 
 **It taxes effort more than ownership.** In many systems, income from work faces income tax plus [social insurance contributions](payroll-taxes-and-social-insurance-contributions.md), while rises in the value of land and other assets are taxed lightly or not at all. The result shifts the burden onto people who earn rather than people who own.
 
-
+<br>
 
 ## Long-term direction
 

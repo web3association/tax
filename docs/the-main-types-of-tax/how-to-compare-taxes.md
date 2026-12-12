@@ -6,7 +6,7 @@ description: Base, rate and incidence, and the four questions asked of every tax
 
 Every tax has a base, a rate and an incidence. Comparing taxes means asking the same questions of each, and looking past who sends the money to the government to who ends up worse off.
 
-
+<br>
 
 ## Base and rate
 
@@ -24,7 +24,7 @@ The **average rate** is the total tax divided by the total base. The **marginal 
 
 If the 20 per cent rate rose to 25 per cent, their tax would rise to £6,858 only if they still earned £40,000. If they worked fewer hours in response, the base would shrink and revenue would rise by less.
 
-
+<br>
 
 ## Who really pays
 
@@ -38,7 +38,7 @@ Employer payroll contributions show the pattern. Employers pay them, but researc
 
 Taxes on long-lasting assets add a further effect. A permanent charge on land is reflected in its price. Whoever owns the land when the charge is announced bears most of the cost, and later buyers pay correspondingly less for it.
 
-
+<br>
 
 ## The questions used on every tax page
 

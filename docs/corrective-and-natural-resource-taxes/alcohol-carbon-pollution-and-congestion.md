@@ -6,7 +6,7 @@ description: Matching the tax to the harm, and when a price works better than a 
 
 The same principle applies across very different harms: charge in proportion to the harm, not to the product. These cases also show when a price works on its own and when it needs regulation or enforcement alongside it.
 
-
+<br>
 
 ## Alcohol
 
@@ -16,7 +16,7 @@ Alcohol harms others through drink-driving, violence and disorder, and its healt
 
 **Where a price is not enough.** Scotland's minimum price per unit of alcohol, a regulation rather than a tax, targets cheap, strong drinks favoured by heavy drinkers. Drink-driving is controlled by law and enforcement, because the harm depends on the circumstances of each journey, which no price can capture.
 
-
+<br>
 
 ## Carbon
 
@@ -27,13 +27,13 @@ Carbon is the clearest case for a corrective tax: the harm falls almost entirely
 
 Emissions trading, used in the EU, sets a limit on total emissions and lets the price adjust. It reaches the same goal from the other direction.
 
-
+<br>
 
 ## Air pollution
 
 Charges on local pollutants, such as low-emission zones for older vehicles, follow the same logic, with the base set by where and how much a vehicle pollutes.
 
-
+<br>
 
 ## Congestion
 
@@ -43,7 +43,7 @@ Congestion depends on time and place, so the charge should too.
 * **Stockholm** ran a trial in 2006 that reduced traffic across the charged cordon by about a fifth. A referendum approved it, and it became permanent in 2007. [Evaluations](https://swopec.hhs.se/ctswps/abs/ctswps2012_003.htm) found that support rose once people experienced the results.
 * **Singapore** has charged for road use at busy times since 1975, now electronically.
 
-
+<br>
 
 ## Price or rule?
 

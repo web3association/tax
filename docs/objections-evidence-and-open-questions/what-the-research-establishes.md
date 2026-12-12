@@ -8,7 +8,7 @@ description: >-
 
 The argument of this resource rests on findings of different strength. Some are among the most consistent results in economics; others depend on models or a small number of cases.
 
-
+<br>
 
 ## Well established
 
@@ -20,7 +20,7 @@ The argument of this resource rests on findings of different strength. Some are 
 * **Congestion charges reduce traffic**, as London and Stockholm show.
 * **Land is a large share of wealth**, and its supply does not respond to taxation.
 
-
+<br>
 
 ## Supported but contested
 
@@ -29,7 +29,7 @@ The argument of this resource rests on findings of different strength. Some are 
 * **Health outcomes from sugar taxes.** The fall in obesity among girls in England is an association rather than proof.
 * **The lifetime fiscal effect of smoking**, which depends on how earlier deaths are counted.
 
-
+<br>
 
 ## Largely untested
 
@@ -37,7 +37,7 @@ The argument of this resource rests on findings of different strength. Some are 
 * **Linking public services to a deposit in the currency.** The [proposal](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md) is designed to answer that unknown, but has not been tried.
 * **A land tax large enough to replace most other taxes.** No modern economy has tried it, which is why the transition proceeds in stages with tests at each one.
 
-
+<br>
 
 ## Research priorities
 

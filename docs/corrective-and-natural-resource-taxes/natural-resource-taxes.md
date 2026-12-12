@@ -10,7 +10,7 @@ Land gives two different rights: the right to occupy and use a location, and the
 
 Unlike a land value tax, natural resource taxes are meant to change behaviour. Natural resources are finite or slow to renew, and society does not want them used without limit, wastefully, or for purposes that do little for the collective good. Like [corrective taxes](when-prices-leave-out-costs.md), they are a desirable distortion. They also collect the value of the resource for the public. And because a price alone cannot decide how a resource should be used, they work alongside policy and planning.
 
-
+<br>
 
 ## Why a separate tax from land value tax
 
@@ -25,7 +25,7 @@ Unlike a land value tax, natural resource taxes are meant to change behaviour. N
 
 Henry George and his followers treated natural resources as part of land, and the principle is the same: value that nature provides belongs to everyone. Treating them as a separate tax makes the design of each clearer. To avoid charging twice, land is valued for a land value tax without the resource rights taxed separately.
 
-
+<br>
 
 ## A desirable distortion
 
@@ -37,7 +37,7 @@ Most taxes distort by discouraging things society wants more of, such as work, i
 
 The rate is set by the scarcity of the resource, the rate at which it renews and the environmental cost of using it, not by the revenue wanted. As with corrective taxes, revenue falls as use falls.
 
-
+<br>
 
 ## Two kinds of charge
 
@@ -47,7 +47,7 @@ The rate is set by the scarcity of the resource, the rate at which it renews and
 
 Most resources need both: a limit on use, and a way to collect the value of what is used.
 
-
+<br>
 
 ## Why a tax alone is not enough
 
@@ -68,7 +68,7 @@ Policy and planning therefore set the limits and priorities, and the tax works w
 
 Planning has risks of its own: capture by powerful users, poor information and rigid rules that outlast their purpose. Published criteria, public reporting of who receives rights and why, and regular review guard against them.
 
-
+<br>
 
 ## Which level is responsible
 
@@ -77,25 +77,25 @@ Planning has risks of its own: capture by powerful users, poor information and r
 
 Where a resource-rich region sits within a nation, the two need an agreed way to share the revenue. [The five core taxes](../introduction-and-scope/the-five-core-taxes.md) sets out how responsibilities divide between levels.
 
-
+<br>
 
 ## Saving for future generations
 
 A non-renewable resource can be extracted only once. Spending all of its revenue as it arrives benefits one generation at the expense of the next. Norway saves its petroleum revenue in a sovereign wealth fund and spends only a small share of the fund each year, so the benefit lasts after the oil runs out.
 
-
+<br>
 
 ## Rent or reward for risk?
 
 Exploration is risky. A tax that takes most of the profit from successful projects but offers nothing on failures would discourage exploration. Well-designed rent taxes avoid this by sharing losses through immediate deductions, so the state takes the same share of costs as of revenues.
 
-
+<br>
 
 ## Political resistance
 
 Resource taxes face concentrated opposition. Australia's Mining Resource Rent Tax, introduced in 2012 after the [Henry Review](https://treasury.gov.au/review/the-australias-future-tax-system-review) recommended a resource rent tax, was repealed in 2014 after a sustained industry campaign.
 
-
+<br>
 
 ## Other scarce rights
 

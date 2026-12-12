@@ -8,7 +8,7 @@ description: >-
 
 The tables apply the [four questions](how-to-compare-taxes.md) to every tax covered in this resource, and show the long-term direction for each under the [goal of this resource](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md). They simplify: each tax's design and setting matter, and the linked pages give the detail.
 
-
+<br>
 
 ## Taxes to phase out
 
@@ -26,7 +26,7 @@ The tables apply the [four questions](how-to-compare-taxes.md) to every tax cove
 | [Wealth and inheritance](taxes-on-wealth-inheritance-and-gifts.md)                         | Saving, staying resident                           | The wealthy and heirs        | Valuation and avoidance                        | Less needed once land and money are charged    |
 | [VAT and sales taxes](taxes-on-spending-vat-and-sales-taxes.md)                            | Work, indirectly                                   | Consumers                    | Larger share of low incomes                    | Keep at a low rate only while needed           |
 
-
+<br>
 
 ## The five core taxes
 
@@ -38,7 +38,7 @@ The tables apply the [four questions](how-to-compare-taxes.md) to every tax cove
 | [Natural resource taxes](../corrective-and-natural-resource-taxes/natural-resource-taxes.md) | Excessive and wasteful use of resources such as water, oil and minerals                                                                                                                        | Resource holders and users                   | Volatile revenue; needs caps and priorities set by planning      | Expand within limits set by policy; national for scarce resources, regional or local for local ones                                 |
 | [Corrective taxes](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md)  | Harmful use, such as [smoking](../corrective-and-natural-resource-taxes/tobacco-duties-and-smoking.md) or [sugary drinks](../corrective-and-natural-resource-taxes/sugar-and-sugary-drinks.md) | Users of the taxed products, such as smokers | Larger share of low incomes; cross-border shopping and smuggling | Keep, set by harm; national framework, with regions funding services such as healthcare                                             |
 
-
+<br>
 
 ## Reading the tables
 

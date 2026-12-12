@@ -9,13 +9,13 @@ description: >-
 
 Corporate income tax is popular because it appears to fall on businesses rather than people. In practice its cost is shared between shareholders, workers and customers, and its base is the most mobile of all the major taxes. It also treats very different businesses alike: a local bakery and a global online marketplace pay the same kind of tax, although they play very different roles in the economy.
 
-
+<br>
 
 ## How it works
 
 Companies pay tax on their profits after deducting costs, including wages, interest and an allowance for the wear of equipment. In the UK, companies with profits up to £50,000 pay 19 per cent and those with profits above £250,000 pay the main rate of 25 per cent. Since 2024, many countries have applied a [global minimum rate of 15 per cent](https://www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html) to large multinational groups.
 
-
+<br>
 
 ## What it does well
 
@@ -23,7 +23,7 @@ Companies pay tax on their profits after deducting costs, including wages, inter
 * **Backs up personal income tax.** Without it, owners could leave income inside a company indefinitely and pay no tax on it.
 * **Collects from foreign owners.** Profits earned locally by foreign-owned firms would otherwise leave the country untaxed.
 
-
+<br>
 
 ## Its problems
 
@@ -35,7 +35,7 @@ Companies pay tax on their profits after deducting costs, including wages, inter
 
 **It favours debt.** Interest is deductible but returns to shareholders are not, so the tax rewards borrowing over equity finance.
 
-
+<br>
 
 ## The damage done by international and platform companies
 
@@ -48,7 +48,7 @@ Large international companies, and especially those that own digital platforms, 
 
 Some governments already tax platform revenue where users are. The UK's [digital services tax](https://www.gov.uk/government/publications/introduction-of-the-digital-services-tax/digital-services-tax) charges 2 per cent on UK revenue of large social media services, search engines and online marketplaces.
 
-
+<br>
 
 ## Long-term direction: two tracks
 

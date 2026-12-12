@@ -8,7 +8,7 @@ description: >-
 
 Several governments have moved revenue from damaging taxes towards land, rents or harms. Their experience shows that gradual shifts can work, and how they can stall.
 
-
+<br>
 
 ## The ACT: from stamp duty to land-based rates
 
@@ -18,7 +18,7 @@ Progress has been slower than planned, and [critics argue](https://www.canberrat
 
 **Lesson:** a long, scheduled transition works, but needs a public measure of progress to stay on track.
 
-
+<br>
 
 ## Sweden: broad reform and a carbon tax
 
@@ -26,7 +26,7 @@ Sweden's 1990–91 tax reform cut marginal income tax rates sharply, taxed capit
 
 **Lesson:** lower rates on income, combined with a rising corrective tax, can be sustained across governments.
 
-
+<br>
 
 ## Estonia: land and distributed profits
 
@@ -34,7 +34,7 @@ Estonia taxes land value, not buildings, and since 2000 has taxed company profit
 
 **Lesson:** a country can remove much of the damage of corporation tax and build its property tax on land alone.
 
-
+<br>
 
 ## British Columbia: a carbon tax that ended
 
@@ -42,19 +42,19 @@ British Columbia introduced a carbon tax in 2008, returned the revenue through t
 
 **Lesson:** returning revenue through general tax cuts made the benefit hard to see, while the charge was visible at every fill-up. Visible rebates and clear reporting matter.
 
-
+<br>
 
 ## Pennsylvania: taxing land more than buildings
 
 Several Pennsylvania cities have taxed land at higher rates than buildings, Pittsburgh for most of the twentieth century. The Land resource examines [their record and the reversals](https://land.economy2.org/real-world-land-tax-systems/pennsylvania-split-rate-taxation-and-development).
 
-
+<br>
 
 ## The UK soft drinks levy
 
 A small, well-designed corrective tax that changed products more than prices. See [sugar and sugary drinks](../corrective-and-natural-resource-taxes/sugar-and-sugary-drinks.md).
 
-
+<br>
 
 ## Common lessons
 

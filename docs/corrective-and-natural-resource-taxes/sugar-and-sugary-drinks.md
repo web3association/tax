@@ -8,7 +8,7 @@ description: >-
 
 Sugary drinks are a leading source of added sugar in many diets, especially children's. Taxes on them are newer than tobacco duties, and their design matters as much as their rate. The UK's levy shows that a tax can work mainly by changing the product rather than by raising its price.
 
-
+<br>
 
 ## Two designs
 
@@ -24,7 +24,7 @@ Sugary drinks are a leading source of added sugar in many diets, especially chil
 
 A flat charge works mainly through consumers buying less. A tiered charge gives producers a strong reason to cut sugar so that their drinks fall into a lower band or out of the tax altogether.
 
-
+<br>
 
 ## What happened in the UK
 
@@ -33,19 +33,19 @@ A flat charge works mainly through consumers buying less. A tiered charge gives 
 * **Childhood obesity may have fallen.** A [study of school measurements](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004160) associated the levy with an 8 per cent relative fall in obesity among girls aged 10 to 11, largest in the most deprived areas. It found no change for boys or younger children, and the link is an association rather than proof.
 * **Revenue was lower than first forecast**, because so many drinks were reformulated. That is the measure of the levy's success.
 
-
+<br>
 
 ## What happened in Mexico
 
 A [study in the BMJ](https://www.bmj.com/content/352/bmj.h6704) found that purchases of taxed drinks in 2014 were 6 per cent lower than expected on average, and 12 per cent lower by December. The fall was largest in low-income households. Purchases of untaxed drinks, mainly bottled water, rose.
 
-
+<br>
 
 ## Household budgets
 
 Under a tiered design, consumers who switch to reformulated or low-sugar drinks pay nothing extra. The cost falls mainly on producers who do not reformulate and on consumers who keep buying the highest-sugar products.
 
-
+<br>
 
 ## Extending the idea to food
 
