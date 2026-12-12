@@ -68,8 +68,8 @@
 
 * [A short history of tax thinking](background/a-short-history-of-tax-thinking.md)
 
-## Resources <a href="#background-and-resources" id="background-and-resources"></a>
+## Resources
 
-* [Connections to related resources](background-and-resources/connections-to-related-resources.md)
-* [Glossary](background-and-resources/glossary.md)
-* [Sources and further reading](background-and-resources/sources-and-further-reading.md)
+* [Connections to related resources](resources/connections-to-related-resources.md)
+* [Glossary](resources/glossary.md)
+* [Sources and further reading](resources/sources-and-further-reading.md)

@@ -22,7 +22,7 @@ Some ideas in this resource are centuries old. Economists have argued for taxing
 
 ## Land and money
 
-**Henry George (1879)** argued in _Progress and Poverty_ that rising land values absorb the gains of economic progress, and proposed a single tax on land value to replace all others. The [Land resource](https://land.economy2.org/background-and-related-reforms/henry-george-and-progress-and-poverty) covers his work.
+**Henry George (1879)** argued in _Progress and Poverty_ that rising land values absorb the gains of economic progress, and proposed a single tax on land value to replace all others. The [Land resource](https://land.economy2.org/background/henry-george-and-progress-and-poverty) covers his work.
 
 **Silvio Gesell (1916)** proposed in _The Natural Economic Order_ both a holding charge on money and public ownership of land, treating idle money and land held for speculation as related problems. **John Maynard Keynes (1936)** called the idea behind Gesell's stamped money sound, while warning that other assets would take money's place.
 
