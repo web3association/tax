@@ -8,7 +8,7 @@ description: >-
 
 Value added tax is the most effective revenue raiser invented in the last century. It raises about a fifth of OECD tax revenue and is hard to evade. Its problems lie in how it is distributed and in the exemptions governments add to it.
 
-
+<br>
 
 ## How it works
 
@@ -16,7 +16,7 @@ VAT is charged at each stage of production on the value added at that stage. Bus
 
 A retail sales tax, used in most US states, is charged only on the final sale.
 
-
+<br>
 
 ## What it does well
 
@@ -25,7 +25,7 @@ A retail sales tax, used in most US states, is charged only on the final sale.
 * **It does not tax saving.** A pound saved and spent later pays the same VAT as a pound spent now.
 * **It reaches spending from existing wealth**, including by retirees and people living on savings, not only spending from current earnings.
 
-
+<br>
 
 ## Its problems
 
@@ -37,7 +37,7 @@ A retail sales tax, used in most US states, is charged only on the final sale.
 
 **It invites fraud and creates thresholds.** Fraud schemes exploit the reclaim system, and businesses below the UK registration threshold of £90,000 often limit their growth to stay under it.
 
-
+<br>
 
 ## Assessment
 

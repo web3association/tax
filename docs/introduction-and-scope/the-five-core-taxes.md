@@ -8,7 +8,7 @@ description: >-
 
 The taxes this resource favours are not interchangeable. Each falls on a different base, and deciding which level of government is responsible for it, whether global, national, regional or local, is a choice in its own right. Two principles guide that choice: keep revenue circulating within the community that creates it, and give each responsibility to the level best able to carry it.
 
-
+<br>
 
 ## The five core taxes
 
@@ -22,7 +22,7 @@ The taxes this resource favours are not interchangeable. Each falls on a differe
 
 The funding shown is a general intention rather than a fixed rule. [What each core tax could fund](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md#what-each-core-tax-could-fund) gives fuller lists and explains why corrective revenue is the exception.
 
-
+<br>
 
 ## Two kinds of core tax
 
@@ -30,7 +30,7 @@ The funding shown is a general intention rather than a fixed rule. [What each co
 
 **Two are desirable distortions.** Natural resource taxes and corrective taxes are meant to reduce usage. This includes resources that are finite or slow to renew or for products that harm people and increase the cost of providing public services. The distortion is the point. Both raise revenue that rises and falls with use, and both need rules and planning alongside the price, because a price alone cannot decide which uses are worthwhile.
 
-
+<br>
 
 ## Who sets, collects and spends
 
@@ -44,7 +44,7 @@ A tax can involve more than one level: one sets the rules, another collects and 
 | Natural resource taxes | National: ownership of resources, limits on extraction, priorities for use and rules against waste                        | National for scarce or strategic resources; regional or local for more abundant resources                                         | Which ever level that collects the tax, with part of non-renewable revenue saved      |
 | Corrective taxes       | National: which products, minimum rates, formal processes and guidance; international coordination for cross-border harms | Usually collected at import or manufacture and passed to regions according to where products are sold; local levies can add to it | Regional and local, trying different approaches to support people and reduce the harm |
 
-
+<br>
 
 ## How to choose the level
 
@@ -54,7 +54,7 @@ A tax can involve more than one level: one sets the rules, another collects and 
 4. **Who has the capacity?** Valuation, collection and enforcement may need the scale of a region or nation.
 5. **Where is experiment useful?** Lower levels can try different approaches, and the successful ones can spread.
 
-
+<br>
 
 ## Land value taxes: local and regional communities
 
@@ -62,7 +62,7 @@ The value of a site comes from its surroundings: nearby jobs, transport, schools
 
 A reliable revenue of their own also lets regions make their own choices. The Nationalism resource notes that limited [fiscal capacity](https://docs.nationalism.io/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy) is one of the main practical limits on regional autonomy. A land value tax gives each area a base it controls, supporting [pluralism between and within political communities](https://docs.nationalism.io/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities). Some baseline services could be funded nationally so that poorer areas are not left behind, but only if the nation's regions are willing to support each other. That is not guaranteed, as [sharing between regions](the-five-core-taxes.md#sharing-between-regions-is-a-choice-not-a-guarantee) explains.
 
-
+<br>
 
 ## Sharing between regions is a choice, not a guarantee
 
@@ -76,19 +76,19 @@ The system therefore does not rely on large transfers between regions:
 
 This protects communities with deep disagreements from having to fund political arrangements they believe are failing elsewhere, and lets each set its own priorities, as the Nationalism resource discusses in [pluralism between and within political communities](https://docs.nationalism.io/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities). Each region is responsible for its own choices: it is not the responsibility of one community to support another that will not change the policies the first believes are failing. The cost is that poorer regions can fall behind if others are unwilling to support them, and the support people receive can differ from one region to another.
 
-
+<br>
 
 ## Money taxes: the nation
 
 A currency belongs to the nation that issues it and is held by the nation's members. A holding charge on it therefore suits national responsibilities: national government, defence, international relations, national infrastructure and national law. A nation can choose to fund more from it, such as state pensions, national standards for healthcare or a small equal dividend for every resident, but only where its regions agree to share in that way. Linking full access to national public services to a [deposit in the currency](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md) connects membership of the national system with contributing to it.
 
-
+<br>
 
 ## Network coin taxes: global networks
 
 A Web3 network serves everyone who uses it, wherever they live. A holding charge on its coin funds the network's operation and the open protocols built on it, which can replace services now run by a few large companies. See [Web3 network coin taxes](../non-distortionary-taxes/web3-network-coin-taxes.md).
 
-
+<br>
 
 ## Natural resource taxes: regional and national
 
@@ -96,7 +96,7 @@ Land gives two different rights: to occupy a location, and to extract or use the
 
 A price alone is not enough. Someone may be willing to pay a high charge for a use that does little for society, and some resources collapse past a threshold. Policy and planning set limits, priorities and the uses that qualify, and the tax works within them. Scarce and strategic resources, such as oil, gas and critical minerals, are a national concern; local resources, such as water, quarried stone and timber, can be managed regionally or locally within a national framework. See [natural resource taxes](../corrective-and-natural-resource-taxes/natural-resource-taxes.md).
 
-
+<br>
 
 ## Corrective taxes: a national framework, local and regional allocation
 
@@ -110,7 +110,7 @@ Responsibility is split between levels:
 
 See [setting the rate and using the revenue](../corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md).
 
-
+<br>
 
 ## Why matching taxes to levels helps
 

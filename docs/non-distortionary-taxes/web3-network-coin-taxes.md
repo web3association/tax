@@ -8,13 +8,13 @@ description: >-
 
 A Web3 network is shared digital infrastructure: a ledger maintained by independent operators, on which people can hold assets, trade, communicate and run applications. A holding charge on the network's own coin can fund that infrastructure and the open services built on it, much as a land value tax funds a town. The Money resource develops the design in [why apply demurrage to the network coin](https://money.economy2.org/web3-network-coins/why-apply-demurrage-to-the-network-coin).
 
-
+<br>
 
 ## Who pays and who receives the proceeds?
 
 Coin holders fund the network treasury through a charge on balances. Transaction fees fall on users when they transact. Combining the two spreads costs between holders and active users. Receipts belong to the network treasury and should enter a national budget estimate only if an explicit arrangement transfers a share to government. Money sets out the [recommended collection and rate rules](https://money.economy2.org/web3-network-coins/recommended-demurrage-implementation).
 
-
+<br>
 
 ## What determines the burden?
 
@@ -22,7 +22,7 @@ At the same charge rate, two users holding the same balance for the same time co
 
 The condition is also the same: people must keep using the network. A rival can copy open-source code, so the sustainable rate is limited by the value the network delivers. Deep liquidity, useful applications and reduced charges for productive positions keep demand steady, as the Money resource explains in [stable demand, incentives and network effects](https://money.economy2.org/web3-network-coins/stable-demand-incentives-and-network-effects).
 
-
+<br>
 
 ## What it funds
 
@@ -31,7 +31,7 @@ The condition is also the same: people must keep using the network. A rival can 
 * **Open-source protocols and tools** that anyone can build on.
 * **Global public goods**, as the network grows. At a 1 per cent annual charge, a network coin with a total value of £10 billion would raise about £100 million a year, and one worth £1 trillion about £10 billion.
 
-
+<br>
 
 ## Open protocols instead of centralised platforms
 
@@ -48,13 +48,13 @@ The value created by everyone's participation then funds shared infrastructure, 
 
 National tax policy can speed up this change. Keeping corporation tax on large international and platform companies, and taxing platform revenue where users are, until open networks have replaced the rent-seeking platforms narrows the advantage those platforms hold. See [taxes on company profits](../the-main-types-of-tax/taxes-on-company-profits.md).
 
-
+<br>
 
 ## A globally beneficial tax
 
 The network crosses borders. Anyone with an internet connection can use it, pays the charge only on what they hold, and benefits from what it funds. Nations can run their own money on the same network as tokens with their own policies, and local communities can build their own services on it. The network coin tax therefore sits at the global level, alongside the other core taxes at local, regional and national levels, as [the five core taxes](../introduction-and-scope/the-five-core-taxes.md) describes.
 
-
+<br>
 
 ## Risks to manage
 

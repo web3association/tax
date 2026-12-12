@@ -6,7 +6,7 @@ description: How a tax stops useful activity, and why the loss grows faster than
 
 A tax on an activity makes it less rewarding, so some of it stops happening. The activity that stops raises no revenue and benefits no one. Economists call this lost value the deadweight loss, or excess burden, of a tax. It is a cost on top of the revenue collected.
 
-
+<br>
 
 ## Three everyday examples
 
@@ -16,7 +16,7 @@ A tax on an activity makes it less rewarding, so some of it stops happening. The
 
 **Moving.** A retired couple would like to move from a family house to a flat. Stamp duty on the flat outweighs the benefit of moving, so they stay. A family that needs the space cannot get it.
 
-
+<br>
 
 ## The pattern
 
@@ -26,7 +26,7 @@ A tax on an activity makes it less rewarding, so some of it stops happening. The
 
 The loss is invisible. No one receives a bill for the job that was not created or the home that was not built.
 
-
+<br>
 
 ## Why the loss grows faster than the rate
 
@@ -37,7 +37,7 @@ Two lessons follow:
 * **Low rates on broad bases** do less damage than high rates on narrow ones.
 * **Relying heavily on a few taxes** pushes their rates into the range where the loss rises fastest.
 
-
+<br>
 
 ## When less activity is a gain
 

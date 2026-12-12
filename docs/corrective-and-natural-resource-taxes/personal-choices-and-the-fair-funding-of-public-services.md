@@ -8,7 +8,7 @@ description: >-
 
 Public services are paid for together but used unequally. Some of that inequality comes from bad luck, and some from choices such as smoking, heavy drinking or a diet high in sugar. Corrective taxes ask people whose choices raise the cost of shared services to contribute more towards them, while care remains available to everyone according to need.
 
-
+<br>
 
 ## The argument
 
@@ -20,13 +20,13 @@ Public services are paid for together but used unequally. Some of that inequalit
 
 This applies the [benefit-received and costs-imposed ideas of fairness](../the-main-types-of-tax/why-we-tax.md).
 
-
+<br>
 
 ## Care stays available according to need
 
 The tax changes who pays, not who is treated. Nobody is refused care or charged more for it because of how they became ill. Collecting at the point of purchase, rather than at the point of treatment, also means the cost falls when the choice is made, spread across the years of consumption, rather than on people when they are sick.
 
-
+<br>
 
 ## Three questions the evidence answers differently
 
@@ -40,7 +40,7 @@ The answers diverge. Smokers cost health services more each year than non-smoker
 
 The purely financial version of the argument is therefore strongest for alcohol and weaker for tobacco. The case does not rest on it alone.
 
-
+<br>
 
 ## Why the case still holds
 
@@ -50,7 +50,7 @@ The purely financial version of the argument is therefore strongest for alcohol 
 
 **Many of the choices are not fully free.** Most smokers start as teenagers and many later want to stop. Marketing, poverty and a lack of healthy alternatives shape diets. Where choice is constrained, the tax should come with support to change: cessation services, reformulation and access to alternatives.
 
-
+<br>
 
 ## What follows
 

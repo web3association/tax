@@ -8,7 +8,7 @@ description: >-
 
 A national holding charge collects a percentage of qualifying currency balances over time. Its value as a tax depends on how much reaches the public budget, who bears the charge and which existing taxes the receipts could replace. Money explains [how demurrage changes the incentive to hold a balance](https://money.economy2.org/money/demurrage). A separate chapter covers [charges collected by Web3 networks](web3-network-coin-taxes.md).
 
-
+<br>
 
 ## Estimating receipts
 
@@ -16,7 +16,7 @@ For a full year, multiply the average balance in each rate band by its annual ra
 
 At 5 per cent a year, someone holding an average of £1,000 would pay about £50. Money spent within days or weeks incurs very little; large balances left idle for years incur much more.
 
-
+<br>
 
 ## Currency supply and the taxable base
 
@@ -26,7 +26,7 @@ At 5 per cent a year, someone holding an average of £1,000 would pay about £50
 
 A transfer between two holders paying the same rate leaves aggregate receipts unchanged. Moving balances into a reduced-rate category can lower receipts even with the same total supply. Where people can switch currencies, a budget must also allow for changes in the domestic currency's purchasing power.
 
-
+<br>
 
 ## What it discourages
 
@@ -36,13 +36,13 @@ Gesell argued that money's low cost of storage gives its holders an advantage ov
 
 Two people who maintain the same average balance at the same rate incur the same charge. One might be holding investment funds while the other needs a reserve for rent or payroll. Assess the burden relative to disposable income and access to alternatives as well as the balance charged.
 
-
+<br>
 
 ## A tax for the nation
 
 A currency belongs to the nation that issues it and is held by the nation's members, so a holding charge on it suits national responsibilities: national government, defence, international relations, national infrastructure and national law. It can be kept to these alone. Whether it also funds national standards for healthcare and other public services, or national welfare, is a choice each nation makes with its regions. Local and regional services, including most support for residents, are funded from land value, and global digital infrastructure from network coin taxes, as [the five core taxes](../introduction-and-scope/the-five-core-taxes.md) sets out.
 
-
+<br>
 
 ## The condition: people keep using it
 
@@ -52,7 +52,7 @@ A proposed [public-services deposit](public-services-and-collateral-in-the-curre
 
 Land is another of the alternatives. In [chapter 23 of the General Theory](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm), Keynes objected that other assets would take money's place as stores of wealth, and noted that land had at times played that role. A land value tax closes that route, so the two charges cover each other's main escape.
 
-
+<br>
 
 ## Compared with inflation and seigniorage
 
@@ -62,7 +62,7 @@ Governments already profit from issuing money, known as **seigniorage**, and inf
 * **It falls only on balances held.** Inflation also erodes wages, pensions and contracts fixed in money terms.
 * **It keeps working in a downturn.** When prices fall, money gains value and holding it becomes more attractive, just when spending is most needed. A holding charge continues to apply.
 
-
+<br>
 
 ## The main objection
 

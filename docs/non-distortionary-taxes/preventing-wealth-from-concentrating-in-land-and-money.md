@@ -8,7 +8,7 @@ description: >-
 
 Land and money taxes are not only less harmful than taxes on work and enterprise. They are needed. Land and money are the two assets that can be accumulated without limit and held at almost no cost, and the returns they earn buy more of both. Without a recurring charge on holding them, wealth concentrates, whatever other taxes exist.
 
-
+<br>
 
 ## Why land and money accumulate
 
@@ -16,7 +16,7 @@ Land and money taxes are not only less harmful than taxes on work and enterprise
 
 **Money is cheap to store.** Unlike goods, which spoil, and labour, which cannot be saved, money can be held for years at little cost and lent at interest. The Money resource explains the [consequences of low-cost storable money](https://money.economy2.org/money/consequences-of-low-cost-storable-money).
 
-
+<br>
 
 ## How the advantage compounds
 
@@ -25,13 +25,13 @@ Land and money taxes are not only less harmful than taxes on work and enterprise
 3. Larger holdings earn larger returns, so the gap between owners and everyone else widens each year.
 4. The holdings pass between generations, so the advantage outlasts the people who built it.
 
-
+<br>
 
 ## Why current taxes do the opposite
 
 Current systems tax earning and enterprise heavily and holding lightly. Income tax, payroll contributions and corporation tax fall on people who work and build. Land is taxed through stale property valuations, often with exemptions for gains on homes, and money balances are not taxed at all. People who already hold land and money can therefore keep accumulating while people trying to earn their way in face the heaviest taxes.
 
-
+<br>
 
 ## What a recurring charge changes
 
@@ -39,7 +39,7 @@ A charge on holding land and money means large holdings must earn their keep thr
 
 Unlike a general wealth tax, these charges fall on the assets at the source of the advantage. Land cannot be moved abroad, and money held as a [deposit for public services](public-services-and-collateral-in-the-currency.md) cannot easily be switched away.
 
-
+<br>
 
 ## Why the two shifts must move together
 

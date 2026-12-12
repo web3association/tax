@@ -8,7 +8,7 @@ description: >-
 
 Each part of the proposed mix falls on different people. Land and money charges fall mostly on people with large holdings. Corrective taxes and VAT fall more heavily, as a share of income, on low-income households. Fairness has to be judged across the whole package, and the package designed so that low-income households do not lose at any stage.
 
-
+<br>
 
 ## Who bears each part
 
@@ -20,7 +20,7 @@ Each part of the proposed mix falls on different people. Land and money charges 
 | VAT                          | Consumers                                | A larger share of low incomes                                                              |
 | Income tax, while it remains | Earners, progressively                   | Low, if allowances are generous                                                            |
 
-
+<br>
 
 ## Tools for keeping the package fair
 
@@ -30,13 +30,13 @@ Each part of the proposed mix falls on different people. Land and money charges 
 4. **Defer for the asset-rich and cash-poor.** Owners with valuable homes and low incomes, often retired, can defer the land charge. The unpaid amount accrues against the property, with interest at a published rate, and is settled when the property is sold or passes on. Eligibility and the treatment of heirs are set out in advance.
 5. **Pair corrective taxes with support.** Free help to stop smoking and access to healthier products give people a way to avoid the tax rather than pay it.
 
-
+<br>
 
 ## Who provides support
 
 Most support for people on low incomes, and for people who are unemployed or disabled, is provided by regions through their own support structures and funded from land value tax. Each region decides how generous that support is. A nation can add a small national minimum funded by the money tax, but it does not have to, so support can differ from one region to another. The tools on this page apply within each region. See [sharing between regions](../introduction-and-scope/the-five-core-taxes.md#sharing-between-regions-is-a-choice-not-a-guarantee).
 
-
+<br>
 
 ## How rebates work
 
@@ -59,7 +59,7 @@ Three limits shape how rebates are used:
 
 Rebates can be paid through the dividend or the benefits system, so no new payment system is needed.
 
-
+<br>
 
 ## Progressivity after income tax
 
@@ -69,7 +69,7 @@ Income tax is the main progressive tax today, which is why it is the last of the
 * **The dividend** is worth most, as a share of income, to those with least.
 * **Rebates and support** offset the cost of corrective taxes for low-income households as a group, while each taxed purchase still costs more.
 
-
+<br>
 
 ## Measure the whole package
 

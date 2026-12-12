@@ -8,20 +8,20 @@ description: >-
 
 Both are taxes on specific goods. Tariffs fall on imports and are mainly used to protect domestic producers. Excise duties fall on particular products such as fuel, tobacco and alcohol, and are used either to raise revenue or to change behaviour.
 
-
+<br>
 
 ## Tariffs
 
 A tariff is a tax on goods when they enter a country. Before income taxes, tariffs were a main source of government revenue. Today they raise little in most rich countries and are used mainly to protect domestic industries or as a bargaining tool in trade disputes.
 
-
+<br>
 
 **What they do well**
 
 * **Collect easily** at the border.
 * **Protect particular industries and jobs** from foreign competition, at least in the short term.
 
-
+<br>
 
 **Their problems**
 
@@ -30,7 +30,7 @@ A tariff is a tax on goods when they enter a country. Before income taxes, tarif
 * **They invite retaliation**, which harms exporters.
 * **They shift purchases to less efficient suppliers**, so consumers pay more for the same goods.
 
-
+<br>
 
 ## Excise duties
 
@@ -41,14 +41,14 @@ An excise duty is a charge per unit or per value on a specific product: fuel, to
 
 The two purposes pull in opposite directions. A duty that succeeds in cutting consumption raises less over time. A duty set only for revenue may be too low to change behaviour, or charged on products that harm no one but the buyer.
 
-
+<br>
 
 **Their problems**
 
 * **They take a larger share of low incomes**, because poorer households spend a larger share of their income on these products.
 * **High rates encourage cross-border shopping and smuggling.**
 
-
+<br>
 
 ## Assessment
 

@@ -8,13 +8,13 @@ description: >-
 
 Property is taxed in two very different ways: by a recurring charge on its value, and by a one-off charge when it changes hands. The first is among the least damaging taxes available. The second is among the most damaging.
 
-
+<br>
 
 ## Recurring property taxes
 
 An annual charge on the value of land and the buildings on it. Examples include UK council tax and business rates and US local property taxes. They usually fund local services.
 
-
+<br>
 
 **What they do well**
 
@@ -22,27 +22,27 @@ An annual charge on the value of land and the buildings on it. Examples include 
 * **They fund services that raise the value of the property taxed.** Good schools, transport and safety are reflected in property prices, which fits the [benefit-received idea of fairness](why-we-tax.md).
 * **They do little harm to growth.** OECD research ranks recurrent taxes on immovable property as the [least harmful](../problems-with-distortionary-taxes/which-distortions-matter-most.md) of the major taxes.
 
-
+<br>
 
 **Their problems**
 
 * **They tax buildings as well as land.** Extending, improving or building on a site raises the bill, so the tax penalises the investment a town needs. The [Land resource](https://land.economy2.org/problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding) sets out how this works.
 * **Valuations go stale.** Council tax in England is still based on property values from April 1991, and the most expensive band pays only three times the cheapest. Owners of high-value homes pay a small share of their property's value.
 
-
+<br>
 
 ## Transaction taxes
 
 A charge when property is bought, such as UK stamp duty land tax or Australian conveyancing duty.
 
-
+<br>
 
 **What they do well**
 
 * **They are easy to collect** at the point of sale, when lawyers and registries are already involved.
 * **They raise large sums when markets are busy.**
 
-
+<br>
 
 **Their problems**
 
@@ -52,7 +52,7 @@ A charge when property is bought, such as UK stamp duty land tax or Australian c
 
 Australian Treasury modelling ranks stamp duty on property transfers among the [least efficient](https://treasury.gov.au/publication/understanding-the-economy-wide-efficiency-and-incidence-of-major-australian-taxes) of the country's major taxes, and the [Mirrlees Review](https://ifs.org.uk/books/tax-design) recommended abolishing it.
 
-
+<br>
 
 ## Assessment
 

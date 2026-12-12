@@ -8,7 +8,7 @@ description: >-
 
 Short answers to the questions most often raised, with links to the pages that explain each in full.
 
-
+<br>
 
 ## The goal
 
@@ -22,7 +22,7 @@ Short answers to the questions most often raised, with links to the pages that e
 
 **Which level of government is responsible for each tax?** It is a decision in its own right. Land value taxes suit local and regional government, money taxes the nation, network coin taxes global networks and natural resource taxes regional or national government. Corrective taxes work best with a national framework and regional and local decisions on spending. See [the five core taxes](../introduction-and-scope/the-five-core-taxes.md).
 
-
+<br>
 
 ## Land, money and network coins
 
@@ -40,7 +40,7 @@ Short answers to the questions most often raised, with links to the pages that e
 
 **How could a network coin tax replace platforms like Facebook, Amazon or Google?** By funding open protocols for social networking, marketplaces, identity and messaging that anyone can build on. Users keep control of their data and identity, and marketplaces charge little more than the cost of running them. See [Web3 network coin taxes](../non-distortionary-taxes/web3-network-coin-taxes.md).
 
-
+<br>
 
 ## Natural resources and corrective taxes
 
@@ -56,7 +56,7 @@ Short answers to the questions most often raised, with links to the pages that e
 
 **Why not just ban harmful products?** Bans suit products where any amount is dangerous. A price lets people choose while reducing the total and charging for the harm. See [alcohol, carbon, pollution and congestion](../corrective-and-natural-resource-taxes/alcohol-carbon-pollution-and-congestion.md).
 
-
+<br>
 
 ## The wider system
 

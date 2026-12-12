@@ -8,7 +8,7 @@ description: >-
 
 Some ideas in this resource are centuries old. Economists have argued for taxing land and charging for harm for more than two hundred years, and a holding charge on money was proposed more than a century ago. Other ideas are recent. They have been set out in the last few years, in this resource and the [Money resource](https://money.economy2.org), and have not yet been tested or widely debated. This page separates the two.
 
-
+<br>
 
 ## Classical foundations
 
@@ -18,7 +18,7 @@ Some ideas in this resource are centuries old. Economists have argued for taxing
 
 **John Stuart Mill (1848)** observed that landlords grow richer in their sleep, without working or taking risks, and proposed taxing future increases in land value.
 
-
+<br>
 
 ## Land and money
 
@@ -28,7 +28,7 @@ Some ideas in this resource are centuries old. Economists have argued for taxing
 
 **Milton Friedman (1969)** argued the opposite case: because money costs nothing to create, holding it should cost nothing too.
 
-
+<br>
 
 ## Correcting prices
 
@@ -36,7 +36,7 @@ Some ideas in this resource are centuries old. Economists have argued for taxing
 
 **William Vickrey**, from the 1950s onward, developed road and congestion pricing, charging most at the times and places where demand is highest.
 
-
+<br>
 
 ## Efficiency and equity
 
@@ -48,7 +48,7 @@ Some ideas in this resource are centuries old. Economists have argued for taxing
 
 **The Henry Review (2010)** in Australia recommended replacing stamp duties with land tax and introducing a resource rent tax, both of which shaped later reforms.
 
-
+<br>
 
 ## Demurrage: an old idea that stayed on the margins
 
@@ -60,7 +60,7 @@ Land value taxation has been debated continuously and used in places such as Den
 
 No national currency has used a holding charge. One practical obstacle was that paper notes had to be stamped by hand. Digital money and Web3 networks remove that obstacle, because a ledger can apply the charge automatically.
 
-
+<br>
 
 ## Recent proposals
 
@@ -74,7 +74,7 @@ The following proposals are recent, developed in the last few years in the Money
 | A minimum deposit in the currency as the condition for full access to public services                                                                                                                                 | [Public services and collateral in the currency](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md)                                                                                                                     | Governments requiring taxes to be paid in their own currency                                                                                                                              |
 | Security deposits for visitors, and contract collateral held in the currencies and network coins a nation designates                                                                                                  | [Public services and collateral in the currency](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md)                                                                                                                     | Visa bonds, bail, tenancy deposits and performance bonds, held in ordinary money                                                                                                          |
 
-
+<br>
 
 ## What is new in this resource
 

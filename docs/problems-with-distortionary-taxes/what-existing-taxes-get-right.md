@@ -8,7 +8,7 @@ description: >-
 
 The current mix of taxes has survived because it works in important ways. Any reform has to keep those strengths while it lasts. The case made here is that the damage existing taxes cause comes from what they tax, so changing their rates and rules can move the damage around but not remove it.
 
-
+<br>
 
 ## What existing taxes get right
 
@@ -20,7 +20,7 @@ The current mix of taxes has survived because it works in important ways. Any re
 
 These are reasons to change gradually, not reasons to keep these taxes for ever.
 
-
+<br>
 
 ## Why adjusting them is not enough
 
@@ -32,7 +32,7 @@ These are reasons to change gradually, not reasons to keep these taxes for ever.
 
 **Heavy reliance raises the cost.** Because hidden costs [grow faster than rates](how-taxes-discourage-what-we-want-more-of.md), asking a few broad taxes to raise everything pushes them into the range where they do the most damage.
 
-
+<br>
 
 ## What follows
 

@@ -16,7 +16,7 @@ The first three fall on bases that cannot shrink when taxed, discourage only idl
 
 The shift is gradual. Each step replaces part of a harmful tax with the same revenue from a better one. Corporation tax on small and local businesses goes early, while tax on large international and platform companies stays until open networks replace their rent-seeking platforms. The transition continues until the harmful taxes can be removed wherever the core taxes can carry the load.
 
-
+<br>
 
 ## What is covered
 
@@ -30,7 +30,7 @@ The shift is gradual. Each step replaces part of a harmful tax with the same rev
 * **Background:** A short history of tax thinking, from Adam Smith to the recent proposals in this resource.
 * **Resources:** Connections to the related resources, a glossary, and sources and further reading.
 
-
+<br>
 
 ## What is not covered
 

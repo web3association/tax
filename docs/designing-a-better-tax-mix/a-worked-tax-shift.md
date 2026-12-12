@@ -8,7 +8,7 @@ description: >-
 
 This page follows the first stage of the [transition](phasing-in-a-tax-shift-and-keeping-it-accountable.md) in a stylised country that raises £100 billion a year in tax across all levels of government. The figures are illustrative, chosen to show the mechanics rather than to forecast any real budget. For a real UK model, see [Dan Neidle's analysis](https://taxpolicy.org.uk/2026/07/12/what-would-a-land-value-tax-actually-do/) of replacing council tax and stamp duty on homes in England with a land value tax.
 
-
+<br>
 
 ## Stage 1: the reform
 
@@ -34,13 +34,13 @@ The shift raises no more revenue overall. The existing property tax raises £5 b
 | Other                                        | 10      | 10      | 0      |
 | **Total**                                    | **100** | **100** | **0**  |
 
-
+<br>
 
 ## Setting the land tax rate
 
 Suppose the country's land, excluding buildings, is assessed at £600 billion. Raising £9 billion needs a rate of 1.5 per cent of assessed land value a year. The figure assumes every bill is paid in the year. A real budget uses cash receipts after relief, deferrals and collection costs.
 
-
+<br>
 
 ## Who gains and who loses
 
@@ -58,7 +58,7 @@ In this example the existing property tax is paid by owners, and 40 per cent of 
 
 A renter's rent does not rise, because it is set by what tenants will pay for the location, which the land tax does not change. The retired owner is the case the [deferral option](keeping-the-system-fair-to-low-incomes.md) exists for. Building on the vacant plot adds only the reduced tax on buildings, which falls further in later stages.
 
-
+<br>
 
 ## Stress tests
 
@@ -72,7 +72,7 @@ A renter's rent does not rise, because it is set by what tenants will pay for th
 
 Three responses close the gaps. Setting the land tax against a revenue target lets the rate adjust when values fall. A reserve covers deferred bills until they are paid. Growth in land values over ten years usually exceeds the fall in corrective receipts, and the fall in corrective receipts comes with a matching fall in the need for the services they fund. Under the [transition rule](phasing-in-a-tax-shift-and-keeping-it-accountable.md), the next stage waits until any gap is closed.
 
-
+<br>
 
 ## Where it leads
 
@@ -80,7 +80,7 @@ Stage 1 is the first of four. In later stages the land value tax rises in announ
 
 How far the later stages go depends on how much the core taxes can raise. Where they fall short, the gap is filled by the least damaging broad tax, such as VAT at a single rate with a rebate, rather than by taxes on income and profits.
 
-
+<br>
 
 ## A separate scenario: a holding charge on money
 

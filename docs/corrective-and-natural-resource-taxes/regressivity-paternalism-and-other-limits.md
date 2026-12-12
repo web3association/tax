@@ -6,7 +6,7 @@ description: The limits of corrective taxes, and how good design reduces each on
 
 Corrective taxes have real limits. They take a larger share of low incomes, they can be seen as governments overriding personal choice, and they can be avoided by switching products or buying elsewhere. Good design reduces each of these problems without removing the case for the tax.
 
-
+<br>
 
 ## Regressivity
 
@@ -18,7 +18,7 @@ Three facts temper this:
 * **The health gains are therefore concentrated among the same households.** The UK soft drinks levy's association with lower obesity was strongest in the most deprived areas.
 * **The revenue can be returned.** Rebates, benefits and allowances can offset the cash burden, as [keeping the system fair to low incomes](../designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes.md) explains.
 
-
+<br>
 
 ## Paternalism
 
@@ -30,7 +30,7 @@ Taxing choices that mainly harm the chooser can look like government deciding wh
 
 The objection carries most weight for products that harm only the consumer and do not involve addiction. The case for taxing them is weaker.
 
-
+<br>
 
 ## Substitution and avoidance
 
@@ -38,13 +38,13 @@ The objection carries most weight for products that harm only the consumer and d
 * **Cheaper versions.** Smokers may switch to cheaper brands or hand-rolled tobacco, so duties need to cover all forms.
 * **Buying elsewhere.** High rates encourage cross-border shopping and smuggling, so enforcement matters.
 
-
+<br>
 
 ## Narrow bases
 
 A tax on one product misses other sources of the same harm. Denmark's tax on saturated fat was repealed after little more than a year, partly because of the difficulty of defining and collecting it across many foods.
 
-
+<br>
 
 ## Political durability
 

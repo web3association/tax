@@ -8,7 +8,7 @@ description: >-
 
 Much of the income of wealthy households comes from owning assets rather than from work. Taxing interest, dividends, rents and gains keeps the current system fair across sources of income. It also taxes saving and, when gains are taxed only on sale, encourages people to hold assets they would otherwise sell.
 
-
+<br>
 
 ## How they work
 
@@ -16,7 +16,7 @@ Interest, dividends and rental profits are usually taxed as income, sometimes at
 
 Most systems exempt large categories: pension savings, tax-free savings accounts and, in the UK, gains on a main home.
 
-
+<br>
 
 ## What they do well
 
@@ -24,7 +24,7 @@ Most systems exempt large categories: pension savings, tax-free savings accounts
 * **Reach the top of the distribution.** Asset income is far more concentrated than wages.
 * **Limit relabelling.** If capital income were untaxed while wages were taxed, wages would be disguised as dividends or gains.
 
-
+<br>
 
 ## Their problems
 
@@ -36,7 +36,7 @@ Most systems exempt large categories: pension savings, tax-free savings accounts
 
 **The base is patchy.** Exemptions for homes and pensions mean the largest stores of wealth for most households are lightly taxed. Rising land values inside homes are largely untaxed, a gap the [Land resource](https://land.economy2.org/problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality) examines.
 
-
+<br>
 
 ## Long-term direction
 
