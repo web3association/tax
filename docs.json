@@ -104,9 +104,9 @@
       {
         "group": "Resources",
         "pages": [
-          "background-and-resources/connections-to-land-money-and-organisational-reform",
+          "background-and-resources/connections-to-related-resources",
           "background-and-resources/glossary",
-          "background-and-resources/resources-and-further-reading"
+          "background-and-resources/sources-and-further-reading"
         ]
       }
     ]
@@ -290,7 +290,7 @@
     },
     {
       "source": "/docs/background-and-resources/connections-to-land-money-and-organisational-reform",
-      "destination": "/background-and-resources/connections-to-land-money-and-organisational-reform"
+      "destination": "/background-and-resources/connections-to-related-resources"
     },
     {
       "source": "/docs/background-and-resources/glossary",
@@ -298,7 +298,15 @@
     },
     {
       "source": "/docs/background-and-resources/resources-and-further-reading",
-      "destination": "/background-and-resources/resources-and-further-reading"
+      "destination": "/background-and-resources/sources-and-further-reading"
+    },
+    {
+      "source": "/background-and-resources/connections-to-land-money-and-organisational-reform",
+      "destination": "/background-and-resources/connections-to-related-resources"
+    },
+    {
+      "source": "/background-and-resources/resources-and-further-reading",
+      "destination": "/background-and-resources/sources-and-further-reading"
     }
   ]
 }

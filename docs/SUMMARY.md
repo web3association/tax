@@ -70,6 +70,6 @@
 
 ## Resources <a href="#background-and-resources" id="background-and-resources"></a>
 
-* [Connections to related resources](background-and-resources/connections-to-land-money-and-organisational-reform.md)
+* [Connections to related resources](background-and-resources/connections-to-related-resources.md)
 * [Glossary](background-and-resources/glossary.md)
-* [Sources and further reading](background-and-resources/resources-and-further-reading.md)
+* [Sources and further reading](background-and-resources/sources-and-further-reading.md)
